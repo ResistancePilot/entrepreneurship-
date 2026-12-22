@@ -46,21 +46,39 @@ Success: a student opening the app on a phone knows in ten seconds what to do ne
 - Judge: no account needed. A private, revocable link per competition round opens only the
   scorecard for that round.
 
+## The startup is the core record
+
+Everything is organized around startups. People move between them; the startup's history stays.
+
+- Phase I: each student founds a startup of one. Phase II and III: startups that advance gain
+  members through hiring; members can be restructured at Hiring II.
+- Membership is dated (startup, person, role, from, to). A student has one current startup.
+- A startup owns its venture profile, evidence log, weekly check-ins, task board, files, team
+  deliverables, hiring posts and competition results. It shows a timeline of who was on it, when.
+- A startup that does not advance is kept, marked "not advancing" (never ranked), and its founder
+  joins another.
+- Individual assignments (revision record, hiring materials, contribution records, portfolio)
+  stay with the person and are shown under the startup they were on when each was due.
+- Current members see the whole startup, including work from before they joined. Former members
+  keep access to work from their own time there. Teacher feedback on a person's submission,
+  resumes and rankings stay private to that person (and the teacher).
+
 ## Student pages
 
 - **This Week:** next class (number, date, time, focus), how to prepare, what is due, checklist,
   announcements. Outside the semester it shows the next or final class.
 - **Roadmap:** 43 meetings grouped by stage (Individual founders, Hiring I, Startup companies,
   Hiring II, Finalist companies, Closure), with "you are here", milestones and competitions.
-- **Work:** every deliverable with due date, instructions, rubric and templates. Submit files or
-  links, resubmit until the teacher locks it, read teacher feedback. Status: not started,
-  in progress, submitted, needs revision, complete.
+- **Work:** every deliverable with due date, instructions, rubric and templates, labeled as the
+  startup's or your own. Submit files or links, resubmit until the teacher locks it, read
+  feedback. Status: not started, in progress, submitted, needs revision, complete.
+- **My Startup:** venture profile, members and roles, charter, evidence log, weekly check-in
+  (one artifact, one strongest evidence, one open assumption, next action), task board (named
+  owner, due date, status), contribution log, files.
 - **Resources:** all downloads and guides, searchable, grouped by stage; rubrics; growth
   benchmarks; financial model worked example; judge prompts.
 - **Venture:** the student's own concept, evidence/assumption log and weekly check-in
   (one artifact, one strongest evidence, one open assumption, next action).
-- **Team:** members and roles, charter, task board (named owner, due date, status),
-  contribution log, team files and team deliverables.
 - **Hiring:** open in hiring windows. Founders post company profile and job description;
   candidates upload a resume, apply and privately rank at least two; founders record evidence
   against criteria; teacher matches.
@@ -68,11 +86,18 @@ Success: a student opening the app on a phone knows in ten seconds what to do ne
 
 ## Teacher pages
 
-- **Overview:** who has missing work, this week's submissions, check-ins needing a reply.
+- **Startups (teacher's home):** one row per startup showing current members, stage, latest
+  check-in and each deliverable as complete, waiting for review, needs revision, in progress,
+  not started or missing (past due and not submitted). Individual assignments show "2 of 3" and
+  expand to names. Filter by stage or "needs attention". Counts of waiting-for-review and missing
+  sit above. No points.
+- **Startup page:** one click from a row: venture, member timeline, submissions, check-ins,
+  tasks, contributions, competition feedback.
+- **Person view:** one click from any name: their startups over the semester, own assignments,
+  tasks, contributions and private notes.
 - **Plan editor:** edit dates, class focus, deliverables, rubrics, resources, announcements;
   publish or hide each.
-- **Roster and teams:** add students, form teams, assign roles; a student keeps their history
-  when teams change.
+- **Roster and membership:** add students, move them between startups, assign roles.
 - **Review:** open submissions, comment, mark complete or needs revision.
 - **Hiring:** open and close events, see rankings, propose and confirm matches.
 - **Competitions:** set order and cohorts, create judge links, see averaged scores with the
@@ -89,8 +114,8 @@ never see scores or a ranking; after release they see who advances and their own
 
 ## Privacy rules
 
-- A student reads only their own submissions, feedback, check-ins, resume and rankings, plus
-  their current and past teams' shared items.
+- A student reads their own submissions, feedback, resume and rankings, plus startup items as
+  described under "The startup is the core record". Nothing from startups they were never on.
 - Founders see applications and resumes sent to their company, never anyone's rankings.
 - Judge links expose presenter names, company names, decks the teacher shares and the rubric.
   Nothing else.
@@ -112,9 +137,9 @@ team charter; contribution log; final proposal checklist; portfolio template.
 ## Delivery order
 
 1. By January 6: sign-in, roster, This Week, Roadmap, Work, Resources, Venture, Review,
-   Plan editor.
-2. By February 5: Competitions and judge links, Progress, teacher Overview.
-3. By February 18: Teams and Hiring.
+   Startups view, Startup page, Person view, Plan editor.
+2. By February 5: Competitions and judge links, Progress.
+3. By February 18: Membership moves and Hiring.
 
 All of it is built in this session if it goes smoothly; the order decides what is checked first.
 

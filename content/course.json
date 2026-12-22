@@ -1,0 +1,915 @@
+{
+ "course": {
+  "title": "Entrepreneurship Through Startup",
+  "term": "Spring 2027",
+  "teacher": "Mr. E",
+  "block": "F Block",
+  "meeting": "Gold 1: 9:50-11:05 a.m. Gold 2: 8:15-9:30 a.m. LC106, The Makery."
+ },
+ "stages": [
+  {
+   "key": "founders",
+   "title": "Individual founders",
+   "start": "2027-01-06",
+   "end": "2027-02-11",
+   "question": "Could this startup serve customers profitably and grow beyond its founder?"
+  },
+  {
+   "key": "hiring1",
+   "title": "Hiring I",
+   "start": "2027-02-18",
+   "end": "2027-02-22",
+   "question": "From founder to company."
+  },
+  {
+   "key": "companies",
+   "title": "Startup companies",
+   "start": "2027-02-24",
+   "end": "2027-03-25",
+   "question": "Can the company deliver its value consistently with people, processes and a defensible path to growth?"
+  },
+  {
+   "key": "hiring2",
+   "title": "Hiring II",
+   "start": "2027-04-05",
+   "end": "2027-04-07",
+   "question": "Company restructuring."
+  },
+  {
+   "key": "finalists",
+   "title": "Finalist companies",
+   "start": "2027-04-09",
+   "end": "2027-05-12",
+   "question": "Can the team persuade experienced professionals that this opportunity merits serious attention?"
+  },
+  {
+   "key": "closure",
+   "title": "Closure",
+   "start": "2027-05-14",
+   "end": "2027-05-20",
+   "question": "Feedback and individual portfolio."
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "stage": "founders",
+   "focus": "Launch the accelerator. Introduce three growth benchmarks and the competition/hiring process; brainstorm, compare and select a venture.",
+   "checkpoint": "One-page concept and rationale"
+  },
+  {
+   "number": 2,
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "stage": "founders",
+   "focus": "Differentiate a problem from a solution. Define a target customer, problem evidence and a value proposition; identify assumptions.",
+   "checkpoint": "Customer/problem statement"
+  },
+  {
+   "number": 3,
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "stage": "founders",
+   "focus": "Define reachable market; research customers, willingness to pay, trends and demand. Plan ethical customer discovery.",
+   "checkpoint": "Market notes; research plan"
+  },
+  {
+   "number": 4,
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "stage": "founders",
+   "focus": "Compare direct/indirect substitutes; map differentiation, business model, channels and customer journey.",
+   "checkpoint": "Competitor matrix; business model"
+  },
+  {
+   "number": 5,
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "stage": "founders",
+   "focus": "Estimate startup capital, fixed/variable costs, unit economics, pricing and break-even. Build initial model.",
+   "checkpoint": "Startup budget; break-even"
+  },
+  {
+   "number": 6,
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "stage": "founders",
+   "focus": "Reverse-engineer sales volume needed for $50K annual profit; test owner workload, cash needs and compensation.",
+   "checkpoint": "Founder-stage projection"
+  },
+  {
+   "number": 7,
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "stage": "founders",
+   "focus": "Model $1M annual sales by price × volume; identify staffing, capacity, marketing costs and profitability; stress-test downside.",
+   "checkpoint": "Growth-stage projection"
+  },
+  {
+   "number": 8,
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "stage": "founders",
+   "focus": "Preliminary pitches, first cohort; classmates record evidence-based feedback. Remaining founders test their own assumptions.",
+   "checkpoint": "Draft pitch; feedback"
+  },
+  {
+   "number": 9,
+   "date": "2027-02-01",
+   "weekday": "Mon",
+   "stage": "founders",
+   "focus": "Preliminary pitches, second cohort; compare feedback and identify highest-impact revisions.",
+   "checkpoint": "Draft pitch; revision priorities"
+  },
+  {
+   "number": 10,
+   "date": "2027-02-03",
+   "weekday": "Wed",
+   "stage": "founders",
+   "focus": "Flexible revision block (late opening). Individual conferences; correct evidence/model weaknesses and work on visuals.",
+   "checkpoint": "Revised financial model and claim"
+  },
+  {
+   "number": 11,
+   "date": "2027-02-05",
+   "weekday": "Fri",
+   "stage": "founders",
+   "focus": "Pitch clinic and final verification. Practice short Q&A, rehearse timing and submit business plan and deck.",
+   "checkpoint": "Individual plan + pitch deck due"
+  },
+  {
+   "number": 12,
+   "date": "2027-02-09",
+   "weekday": "Tue",
+   "stage": "founders",
+   "focus": "Competition I, first cohort. Judge business evidence, growth potential and pitch; all students attend and record constructive feedback.",
+   "checkpoint": "Competition pitch score"
+  },
+  {
+   "number": 13,
+   "date": "2027-02-11",
+   "weekday": "Thu",
+   "stage": "founders",
+   "focus": "Competition I, second cohort. Complete judging before announcing which business ideas advance. Discuss next hiring phase.",
+   "checkpoint": "Selection and founder feedback"
+  },
+  {
+   "number": 14,
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "stage": "hiring1",
+   "focus": "Careers workshop: candidates build a one-page resume, identify strengths and review company opportunities. Founders define needed work, write a job description and interview rubric. Everyone prepares interview responses and questions.",
+   "checkpoint": "Resume or job description; interview prep"
+  },
+  {
+   "number": 15,
+   "date": "2027-02-22",
+   "weekday": "Mon",
+   "stage": "hiring1",
+   "focus": "Structured hiring event: company introductions, interviews, preference matching, confirmation and team agreement.",
+   "checkpoint": "Hiring record; team assignments"
+  },
+  {
+   "number": 16,
+   "date": "2027-02-24",
+   "weekday": "Wed",
+   "stage": "companies",
+   "focus": "Company kickoff: share prior evidence and feedback, assign responsibilities, evaluate competing assumptions and establish working agreement and milestones.",
+   "checkpoint": "Team charter; revision priorities"
+  },
+  {
+   "number": 17,
+   "date": "2027-02-26",
+   "weekday": "Fri",
+   "stage": "companies",
+   "focus": "Customer discovery: define a high-risk assumption; design interview, survey, observation or experiment and success criteria.",
+   "checkpoint": "Validation plan and data collection"
+  },
+  {
+   "number": 18,
+   "date": "2027-03-02",
+   "weekday": "Tue",
+   "stage": "companies",
+   "focus": "Build a minimum useful prototype, mockup, demo or service workflow; use feedback to change an important decision.",
+   "checkpoint": "Test artifact; iteration notes"
+  },
+  {
+   "number": 19,
+   "date": "2027-03-04",
+   "weekday": "Thu",
+   "stage": "companies",
+   "focus": "Create acquisition funnel: reachable customers, channel test, conversion and repeat purchase assumptions, costs and sales targets.",
+   "checkpoint": "Sales/marketing model"
+  },
+  {
+   "number": 20,
+   "date": "2027-03-08",
+   "weekday": "Mon",
+   "stage": "companies",
+   "focus": "Map delivery operations, suppliers, bottlenecks and capacity. Connect forecast volume to realistic processes and quality controls.",
+   "checkpoint": "Operations / capacity map"
+  },
+  {
+   "number": 21,
+   "date": "2027-03-10",
+   "weekday": "Wed",
+   "stage": "companies",
+   "focus": "Design staffing plan, responsibilities, scheduling, loaded payroll and capacity; test hiring timing and founder delegation.",
+   "checkpoint": "Staffing and cost plan"
+  },
+  {
+   "number": 22,
+   "date": "2027-03-15",
+   "weekday": "Mon",
+   "stage": "companies",
+   "focus": "Explore funding, cash needs, business structure, liability, ethical obligations and industry-specific constraints. Research applicable requirements.",
+   "checkpoint": "Risk and funding memo"
+  },
+  {
+   "number": 23,
+   "date": "2027-03-17",
+   "weekday": "Wed",
+   "stage": "companies",
+   "focus": "Update projections using new evidence; model base/downside and compare the $50K and $1M growth cases. Audit assumptions and math.",
+   "checkpoint": "Revised financial workbook"
+  },
+  {
+   "number": 24,
+   "date": "2027-03-19",
+   "weekday": "Fri",
+   "stage": "companies",
+   "focus": "Integrate the company dossier; peer challenge, rehearsal and Q&A preparation. Submit plan and competition deck.",
+   "checkpoint": "Team dossier + deck due"
+  },
+  {
+   "number": 25,
+   "date": "2027-03-23",
+   "weekday": "Tue",
+   "stage": "companies",
+   "focus": "Competition II, first cohort. Three teams (illustrative) present evidence, revised business model, financial growth and execution.",
+   "checkpoint": "Competition pitch score"
+  },
+  {
+   "number": 26,
+   "date": "2027-03-25",
+   "weekday": "Thu",
+   "stage": "companies",
+   "focus": "Competition II, second cohort. Complete independent judging; identify finalists and reflect on transferable work.",
+   "checkpoint": "Finalist selection and feedback"
+  },
+  {
+   "number": 27,
+   "date": "2027-04-05",
+   "weekday": "Mon",
+   "stage": "hiring2",
+   "focus": "Finalist companies review gaps, current staff and implementation goals; candidates update resumes with real project accomplishments. All prepare evidence-based interviews.",
+   "checkpoint": "Updated resume or staffing plan + posting"
+  },
+  {
+   "number": 28,
+   "date": "2027-04-07",
+   "weekday": "Wed",
+   "stage": "hiring2",
+   "focus": "Hiring Event II: opportunities, role interviews, private mutual preferences and teacher-approved placement; restructure teams.",
+   "checkpoint": "Final team chart and role commitments"
+  },
+  {
+   "number": 29,
+   "date": "2027-04-09",
+   "weekday": "Fri",
+   "stage": "finalists",
+   "focus": "Reset company plan; integrate new people, prioritize judge feedback, establish goals, milestones and division of labor.",
+   "checkpoint": "Team charter and ownership map"
+  },
+  {
+   "number": 30,
+   "date": "2027-04-13",
+   "weekday": "Tue",
+   "stage": "finalists",
+   "focus": "Revisit product, value proposition, business model and competitive advantage. Resolve inconsistencies across plan and model.",
+   "checkpoint": "Refined business model"
+  },
+  {
+   "number": 31,
+   "date": "2027-04-15",
+   "weekday": "Thu",
+   "stage": "finalists",
+   "focus": "Extend or strengthen market validation; improve prototype or service proof of concept; document limits and results.",
+   "checkpoint": "Validation / test evidence"
+  },
+  {
+   "number": 32,
+   "date": "2027-04-19",
+   "weekday": "Mon",
+   "stage": "finalists",
+   "focus": "Build implementation roadmap: resources, process, hires, customer acquisition, time, dependencies and launch milestones.",
+   "checkpoint": "Action plan with ownership"
+  },
+  {
+   "number": 33,
+   "date": "2027-04-21",
+   "weekday": "Wed",
+   "stage": "finalists",
+   "focus": "Audit revenue, expenses, unit economics, break-even, capacity and base/downside cases; update cash needs.",
+   "checkpoint": "Financial workbook audit"
+  },
+  {
+   "number": 34,
+   "date": "2027-04-23",
+   "weekday": "Fri",
+   "stage": "finalists",
+   "focus": "Compare funding paths, capital needs, use of funds and milestones. Define a specific, reasonable request or next step.",
+   "checkpoint": "Funding / use-of-funds plan"
+  },
+  {
+   "number": 35,
+   "date": "2027-04-27",
+   "weekday": "Tue",
+   "stage": "finalists",
+   "focus": "Stress-test operational bottlenecks, competition, ethics, legal requirements and financial risk. Establish mitigations.",
+   "checkpoint": "Risk register and contingency"
+  },
+  {
+   "number": 36,
+   "date": "2027-04-29",
+   "weekday": "Thu",
+   "stage": "finalists",
+   "focus": "Integrate the final business plan; cross-check forecasts, market proof, growth assumptions and citations.",
+   "checkpoint": "Business plan draft"
+  },
+  {
+   "number": 37,
+   "date": "2027-05-04",
+   "weekday": "Tue",
+   "stage": "finalists",
+   "focus": "Develop professional pitch deck: problem, evidence, solution, economics, growth, team, risk and clear next step.",
+   "checkpoint": "Final deck draft"
+  },
+  {
+   "number": 38,
+   "date": "2027-05-06",
+   "weekday": "Thu",
+   "stage": "finalists",
+   "focus": "Mock industry panel; timed rehearsal with hard questions and independent scoring against final rubric; identify changes.",
+   "checkpoint": "Mock pitch feedback"
+  },
+  {
+   "number": 39,
+   "date": "2027-05-10",
+   "weekday": "Mon",
+   "stage": "finalists",
+   "focus": "Refine materials, verify financials and narrative, rehearse speaker handoffs and Q&A. Submit final plan and deck.",
+   "checkpoint": "Final dossier + deck due"
+  },
+  {
+   "number": 40,
+   "date": "2027-05-12",
+   "weekday": "Wed",
+   "stage": "finalists",
+   "focus": "Final pitch competition: industry professionals, independent review, Q&A and feedback.",
+   "checkpoint": "Final pitch and panel feedback"
+  },
+  {
+   "number": 41,
+   "date": "2027-05-14",
+   "weekday": "Fri",
+   "stage": "closure",
+   "focus": "Debrief panel feedback and compare what changed across rounds; identify the next test or action. Backup event if needed.",
+   "checkpoint": "Panel-feedback response"
+  },
+  {
+   "number": 42,
+   "date": "2027-05-18",
+   "weekday": "Tue",
+   "stage": "closure",
+   "focus": "Individual portfolio workshop; organize evidence from founder and company roles. If final event moved, incorporate panel debrief here.",
+   "checkpoint": "Portfolio and reflection draft"
+  },
+  {
+   "number": 43,
+   "date": "2027-05-20",
+   "weekday": "Thu",
+   "stage": "closure",
+   "focus": "Submit final portfolio; reflect on entrepreneurial judgment, team leadership and career skills. Recognize all students’ growth.",
+   "checkpoint": "Individual final portfolio due"
+  }
+ ],
+ "deliverables": [
+  {
+   "key": "founder_plan",
+   "title": "Milestone I: Individual venture plan",
+   "stage": "founders",
+   "due": "2027-02-05",
+   "scope": "individual",
+   "rubric": "founder_plan",
+   "instructions": "Submit a written plan, a financial workbook (or clearly labeled calculation tables) and your pitch deck. Clarity matters more than page count. Use headings and purposeful graphics, and include source links and assumptions.\n\n- **Opportunity:** problem evidence, target customer, value proposition, differentiation\n- **Market:** customer research, competitors and substitutes, demand assumptions and how you will test them\n- **Business model:** product or service, price, delivery, customer acquisition, resources\n- **Startup viability:** startup costs, funding need, unit economics, recurring costs, break-even\n- **Growth model:** separate annual forecasts for $50,000 profit and $1 million revenue, with capacity, staffing, margins and a downside case\n- **Risk and responsible action:** biggest assumptions, ethics or constraints, next validation steps, credible sources"
+  },
+  {
+   "key": "prelim_revision",
+   "title": "Preliminary pitch and revision record",
+   "stage": "founders",
+   "due": "2027-02-05",
+   "scope": "individual",
+   "rubric": "prelim_pitch",
+   "instructions": "Pitch for four minutes, then take two minutes of feedback (Jan 27 or Feb 1). Submit a short revision record with the concrete changes you made, or why you decided not to change something. A summary of praise does not count."
+  },
+  {
+   "key": "comp1_pitch",
+   "title": "Competition I pitch",
+   "stage": "founders",
+   "due": "2027-02-09",
+   "scope": "individual",
+   "rubric": "comp1_pitch",
+   "instructions": "Six minutes to pitch, two minutes of Q&A. You present Feb 9 or Feb 11. Your deck is locked on Feb 5 so both groups are comparable; only approved logistical edits after that."
+  },
+  {
+   "key": "hiring1",
+   "title": "Hiring Event I materials",
+   "stage": "hiring1",
+   "due": "2027-02-22",
+   "scope": "individual",
+   "rubric": "hiring",
+   "instructions": "**Candidates:** a one-page resume with real skills and achievements (no private contact details), plus two examples of past work told as situation, action, result.\n\n**Founders:** a short company profile and job description with responsibilities, essential skills, expected work and interview criteria.\n\nEveryone prepares interview answers and questions, and finishes with a role-fit reflection."
+  },
+  {
+   "key": "company_dossier",
+   "title": "Milestone II: Company development dossier",
+   "stage": "companies",
+   "due": "2027-03-19",
+   "scope": "team",
+   "rubric": "company_dossier",
+   "instructions": "An updated business plan, evidence log, financial workbook and competition deck, with at least one documented market-validation activity and one prototype, service workflow or feasibility test.\n\n- What changed since Competition I, and the evidence that justified it\n- Customer evidence, target market, solution, prototype or test, feedback and revisions\n- Sales channels, acquisition assumptions, repeat use and a plausible sales forecast\n- Workflow, capacity, suppliers, staffing and costs at both growth thresholds\n- Break-even and profit projections, base and downside cases, funding and cash needs\n- Biggest risks, regulatory research, ethics, and each person's contribution"
+  },
+  {
+   "key": "comp2_pitch",
+   "title": "Competition II pitch",
+   "stage": "companies",
+   "due": "2027-03-23",
+   "scope": "team",
+   "rubric": "comp2_pitch",
+   "instructions": "Ten minutes to pitch, six minutes of Q&A. You present Mar 23 or Mar 25. Every team member contributes to delivery or Q&A."
+  },
+  {
+   "key": "contrib2",
+   "title": "Phase II contribution record",
+   "stage": "companies",
+   "due": "2027-03-25",
+   "scope": "individual",
+   "rubric": "contribution2",
+   "instructions": "Document the work you owned, how you followed through with your team, and the reasoning behind your own decisions."
+  },
+  {
+   "key": "hiring2",
+   "title": "Hiring Event II materials",
+   "stage": "hiring2",
+   "due": "2027-04-07",
+   "scope": "individual",
+   "rubric": "hiring",
+   "instructions": "Candidates update their resume with real project accomplishments. Finalist companies post their staffing plan and roles. Finish with a reflection on professional growth and role fit."
+  },
+  {
+   "key": "final_proposal",
+   "title": "Milestone III: Final business proposal",
+   "stage": "finalists",
+   "due": "2027-05-10",
+   "scope": "team",
+   "rubric": "final_proposal",
+   "instructions": "One coherent proposal, an editable financial model, a final pitch deck and supporting evidence. Real sales, outside funding and legal formation are not required.\n\n- Executive summary, customer opportunity, demand evidence, competitors, value proposition\n- Refined offer, validation results, iteration, and a demonstration or proof of concept\n- Business model, price, sales process, acquisition, market size, growth assumptions\n- Implementation roadmap: people, resources, timeline, responsibilities, quality, capacity\n- Financial projections: startup and recurring costs, the $50,000 profit and $1 million revenue scenarios, break-even, cash, payroll, base and downside cases\n- Funding or self-funded path, use of funds and milestones\n- Risks, ethics and regulation, sources, remaining unknowns\n- Team contribution record, clear charts, and a specific ask or next step"
+  },
+  {
+   "key": "final_pitch",
+   "title": "Final pitch to the industry panel",
+   "stage": "finalists",
+   "due": "2027-05-12",
+   "scope": "team",
+   "rubric": "final_pitch",
+   "instructions": "Twelve minutes to pitch, six minutes of Q&A in front of industry professionals. Proposed date May 12 (backup May 14)."
+  },
+  {
+   "key": "contrib3",
+   "title": "Phase III contribution record",
+   "stage": "closure",
+   "due": "2027-05-20",
+   "scope": "individual",
+   "rubric": "contribution3",
+   "instructions": "Evidence of your own work and ownership, collaboration and follow-through, and how you responded to feedback."
+  },
+  {
+   "key": "portfolio",
+   "title": "Individual final portfolio",
+   "stage": "closure",
+   "due": "2027-05-20",
+   "scope": "individual",
+   "rubric": "portfolio",
+   "instructions": "- Your original founder concept and what you learned from research, modeling and Competition I\n- Professional growth: resume or hiring materials, roles, contributions, decisions, collaboration, and at least one feedback-driven revision\n- How the business changed, including one financial tradeoff, one risk and one open question\n- What you would do differently, and an evidence-based next step for a future venture"
+  }
+ ],
+ "rubrics": [
+  {
+   "key": "competition",
+   "title": "Competition selection rubric",
+   "note": "Used to decide which ventures advance. It is separate from your course grade.",
+   "criteria": [
+    {
+     "label": "Customer value and market opportunity",
+     "points": 20,
+     "detail": "Specific need, customer, value proposition and evidence of demand."
+    },
+    {
+     "label": "Financial viability and economics",
+     "points": 25,
+     "detail": "Credible pricing, costs, margins, break-even, startup/cash needs and profit logic."
+    },
+    {
+     "label": "Feasibility and execution",
+     "points": 20,
+     "detail": "Operational process, resources, staffing, constraints, and realistic next steps."
+    },
+    {
+     "label": "Scalability",
+     "points": 20,
+     "detail": "Evidence-backed path to $50K annual profit and $1M annual revenue; capacity and sustainable economics."
+    },
+    {
+     "label": "Evidence and risk",
+     "points": 10,
+     "detail": "Credible sources, assumptions, test results and risk mitigation appropriate to stage."
+    },
+    {
+     "label": "Communication",
+     "points": 5,
+     "detail": "Organized pitch and thoughtful, responsive answers."
+    }
+   ]
+  },
+  {
+   "key": "founder_plan",
+   "title": "Individual venture plan",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Opportunity/customer/value",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Market and competition",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Business model and pricing",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Startup costs, unit economics and break-even",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Both growth models and downside case",
+     "points": 40,
+     "detail": ""
+    },
+    {
+     "label": "Risks, sources and unknowns",
+     "points": 10,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "prelim_pitch",
+   "title": "Preliminary pitch and revisions",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Clear initial pitch and evidence",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Active use of feedback",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Specific revisions or justified decisions not to revise",
+     "points": 10,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "comp1_pitch",
+   "title": "Competition I pitch",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Venture argument and evidence",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Financial/growth explanation",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Clarity, visuals and timing",
+     "points": 15,
+     "detail": ""
+    },
+    {
+     "label": "Responsive Q&A",
+     "points": 15,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "hiring",
+   "title": "Each hiring event",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Professional materials (resume or job posting/staffing plan)",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Interview preparation",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Interview communication and evidence-based evaluation",
+     "points": 15,
+     "detail": ""
+    },
+    {
+     "label": "Role-fit reflection and commitments",
+     "points": 5,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "company_dossier",
+   "title": "Company dossier",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Customer validation/evidence and documented iteration",
+     "points": 30,
+     "detail": ""
+    },
+    {
+     "label": "Solution and prototype/feasibility",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Sales and marketing",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Operations and staffing",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Revised financial/growth model",
+     "points": 40,
+     "detail": ""
+    },
+    {
+     "label": "Risks, funding and source quality",
+     "points": 15,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "comp2_pitch",
+   "title": "Competition II pitch",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Shared venture evidence and execution",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Shared financial/growth case",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Shared organization and visuals",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Individual delivery/contribution and Q&A",
+     "points": 15,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "contribution2",
+   "title": "Phase II contribution record",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Documented work and ownership",
+     "points": 15,
+     "detail": ""
+    },
+    {
+     "label": "Collaborative follow-through",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Individual explanation of decisions",
+     "points": 5,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "final_proposal",
+   "title": "Final company proposal",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Opportunity, market and competition",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Product/validation and iteration",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Sales/growth strategy",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Operations/staffing and implementation",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Financial modeling, funding and scaling",
+     "points": 40,
+     "detail": ""
+    },
+    {
+     "label": "Risks, ethics, sources and remaining unknowns",
+     "points": 15,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "final_pitch",
+   "title": "Final pitch",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Shared evidence and value proposition",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Shared financial/growth case",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Shared implementation and risk",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Shared visual communication, timing and coordination",
+     "points": 10,
+     "detail": ""
+    },
+    {
+     "label": "Individual substantive delivery and Q&A",
+     "points": 20,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "contribution3",
+   "title": "Phase III contribution record",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Evidence of individual work and ownership",
+     "points": 25,
+     "detail": ""
+    },
+    {
+     "label": "Collaboration and follow-through",
+     "points": 15,
+     "detail": ""
+    },
+    {
+     "label": "Explanation of decisions and feedback response",
+     "points": 10,
+     "detail": ""
+    }
+   ]
+  },
+  {
+   "key": "portfolio",
+   "title": "Individual final portfolio",
+   "note": "Grades are recorded in Canvas.",
+   "criteria": [
+    {
+     "label": "Founder-stage evidence and learning",
+     "points": 20,
+     "detail": ""
+    },
+    {
+     "label": "Professional growth and documented contributions",
+     "points": 30,
+     "detail": ""
+    },
+    {
+     "label": "Analysis of venture evolution and tradeoffs",
+     "points": 30,
+     "detail": ""
+    },
+    {
+     "label": "Mindset reflection and actionable next step",
+     "points": 20,
+     "detail": ""
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "key": "how_class_works",
+   "title": "How class works",
+   "stage": null,
+   "body": "A typical 75-minute block: 5 min opening decision or case, 15 min mini-lesson, 45 min venture work and check-ins, 10 min submit evidence and plan next steps.\n\n**Every weekly check-in needs:** one artifact or update, your strongest piece of evidence, one unresolved assumption and your next action.\n\nLabel hypothetical findings. Never invent interviews, demand or citations. Interviews, prototypes and off-campus work follow school approvals and privacy practices. AI is an aid when authorized: verify facts and math, edit the output and defend your own decisions."
+  },
+  {
+   "key": "benchmarks",
+   "title": "The three growth benchmarks",
+   "stage": null,
+   "body": "| Stage | Target | Explain |\n|---|---|---|\n| 1. Viable startup | First paying customers; break-even | Problem, willingness to pay, delivery cost, startup funding, first-year assumptions |\n| 2. Sustainable founder business | $50,000 annual operating profit | Revenue, volume, costs, owner pay assumptions, cash needs, founder workload |\n| 3. Scalable company | $1 million annual revenue | Customer volume, staffing cost and capacity, processes, marketing, capital, margin, risk |\n\nThese are modeled targets, not sales quotas. Operating profit is revenue less operating costs before income tax; say whether your own pay is included. $1 million is revenue, not profit."
+  },
+  {
+   "key": "financial_example",
+   "title": "Financial model: worked example",
+   "stage": null,
+   "body": "Service business, $100 average order, $30 non-payroll variable cost per order. No founder salary included.\n\n| Annual model | Founder stage | Growth stage |\n|---|---|---|\n| Orders | 1,000 | 10,000 |\n| Revenue | $100,000 | $1,000,000 |\n| Variable costs | $30,000 | $300,000 |\n| Payroll and benefits | $0 | $350,000 |\n| Other fixed costs | $20,000 | $150,000 |\n| Operating profit before tax | $50,000 | $200,000 |\n| Operating margin | 50% | 20% |\n\nFounder-stage break-even: $20,000 / ($100 - $30) = 286 orders. At scale, 10,000 orders over 250 days is 40 a day; a one-hour service needs at least 40 billable hours daily. Check cost and capacity together. Separate startup purchases from recurring costs, use base and downside cases, and show the source of each estimate."
+  },
+  {
+   "key": "judge_prompts",
+   "title": "Questions judges will ask",
+   "stage": null,
+   "body": "- What evidence shows customers would pay, not just like the idea?\n- Which assumption drives profit most? What if it is worse than expected?\n- What annual volume gets you to $50,000 profit and $1 million revenue?\n- What must change operationally when the founder can no longer do all the work?\n- What are the biggest risks or regulations, and how will you manage them?\n- What would you do with the next increment of time, resources or funding?"
+  },
+  {
+   "key": "prelim_guide",
+   "title": "Preliminary pitches: how they run",
+   "stage": "founders",
+   "body": "Jan 27 and Feb 1. Four minutes to pitch, two minutes of feedback, one minute to switch. Feedback prompts: What is compelling? What is unsupported? What financial or scaling assumption should be tested?"
+  },
+  {
+   "key": "competition_guide",
+   "title": "Competitions: formats and rules",
+   "stage": null,
+   "body": "**Competition I (Feb 9 and 11):** 6 min pitch, 2 min Q&A. Judged on viability, growth potential and evidence, not popularity.\n\n**Competition II (Mar 23 and 25):** 10 min pitch, 6 min Q&A. Stronger evidence expected. About half the companies advance.\n\n**Final (May 12, backup May 14):** 12 min pitch, 6 min Q&A, industry panel.\n\nResults are released only after everyone has presented. Scores and feedback are private. Competition placement has no grade weight."
+  },
+  {
+   "key": "hiring_guide",
+   "title": "Hiring events: how they run",
+   "stage": "hiring1",
+   "body": "5 min opening, 8 min company recruitment pitches, 30 min interview rotations, 10 min private preference rankings, 12 min offers and matching, 10 min team agreement and reflection.\n\nCandidates rank at least two roles where available. Founders note the strongest evidence against their job criteria. Your teacher reviews matches for skills, fairness and team size. Everyone gets a meaningful role. No real employment or pay is promised. An offer is not a measure of academic performance."
+  },
+  {
+   "key": "final_agenda",
+   "title": "Final pitch day agenda",
+   "stage": "finalists",
+   "body": "| Time | Activity |\n|---|---|\n| 9:50-9:55 | Welcome and introductions |\n| 9:55-10:15 | Company 1: 12 min pitch, 6 min Q&A, 2 min switch |\n| 10:15-10:35 | Company 2 |\n| 10:35-10:55 | Company 3 |\n| 10:55-11:05 | Scoring, panel comments, recognition |"
+  }
+ ]
+}
