@@ -63,7 +63,7 @@ spec; `financial-model.xlsx` with live formulas, the rest `.docx`).
 - [ ] Verify with `query_database`: RLS enabled on every public table; no grade or score column
   outside competition tables.
 
-### Task 4: Content, This Week, Roadmap
+### Task 4: Content, schedule-driven dashboard (with assigned tasks and teammates), Roadmap
 
 - [ ] Load `seed.sql`. Verify 43 session rows.
 - [ ] Ask for This Week and Roadmap, including Review Focus 4.
@@ -81,7 +81,7 @@ spec; `financial-model.xlsx` with live formulas, the rest `.docx`).
 
 ### Task 7: Membership moves and Hiring
 
-- [ ] Ask for membership moves, postings, resumes, private rankings,
+- [ ] Ask for Advance/Sunset with preview and undo, the talent pool, membership moves, postings, resumes, private rankings,
   matching (Review Focus 2 and 5).
 
 ### Task 8: Verification

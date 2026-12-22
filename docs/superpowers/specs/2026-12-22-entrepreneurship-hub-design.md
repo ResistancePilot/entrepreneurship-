@@ -46,6 +46,30 @@ Success: a student opening the app on a phone knows in ten seconds what to do ne
 - Judge: no account needed. A private, revocable link per competition round opens only the
   scorecard for that round.
 
+## The schedule is the spine
+
+The app is always pointed at the next step. Every class, deliverable, task, competition and hiring
+event hangs off the plan's calendar, and the current step is worked out from today's date (the
+teacher can move dates, and everything follows).
+
+- A student's dashboard leads with what to work on now: this class's focus and checkpoint, the
+  next due date, **their own assigned tasks**, and **their teammates with what each is assigned**.
+  Then what comes next.
+- Task board entries name an owner and attach to a class or deliverable, so they surface at the
+  right time. Unfinished ones carry forward, marked late.
+- The teacher's home shows the current step first: where each startup stands on it.
+
+## Sunsetting startups and the talent pool
+
+- After a pitch round the teacher marks each startup **Advance** or **Sunset** (plain wording for
+  students: "did not advance"; never ranked). Nothing changes until the teacher releases results,
+  with a preview of who will be freed and a way to undo.
+- Sunsetting ends every membership in that startup. Those people become **Available** in the
+  talent pool. The startup and its work are kept, read-only, for its former members.
+- Surviving startups post roles and hire from the pool. A teacher-confirmed match creates the new
+  membership. The teacher can also place anyone directly.
+- The teacher's home always shows who is still unplaced.
+
 ## The startup is the core record
 
 Everything is organized around startups. People move between them; the startup's history stays.
@@ -55,8 +79,7 @@ Everything is organized around startups. People move between them; the startup's
 - Membership is dated (startup, person, role, from, to). A student has one current startup.
 - A startup owns its venture profile, evidence log, weekly check-ins, task board, files, team
   deliverables, hiring posts and competition results. It shows a timeline of who was on it, when.
-- A startup that does not advance is kept, marked "not advancing" (never ranked), and its founder
-  joins another.
+- A startup that does not advance is sunset (above).
 - Individual assignments (revision record, hiring materials, contribution records, portfolio)
   stay with the person and are shown under the startup they were on when each was due.
 - Current members see the whole startup, including work from before they joined. Former members
