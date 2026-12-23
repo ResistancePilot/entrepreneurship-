@@ -1,0 +1,297 @@
+[
+ {
+  "key": "founder_plan",
+  "criteria": [
+   {
+    "label": "Opportunity/customer/value",
+    "points": 25,
+    "detail": "Strong (22–25): Names a specific customer, shows the problem with evidence, and states a value and difference that follow from it. Developing (13–21): Customer or problem is broad; evidence is thin or mostly opinion; value is generic. Missing or weak (0–12): No clear customer or problem, or only a description of the product."
+   },
+   {
+    "label": "Market and competition",
+    "points": 20,
+    "detail": "Strong (17–20): Sizes a reachable market with sourced or labeled numbers and compares direct, indirect and do-nothing alternatives honestly. Developing (10–16): Market is large or vague; some numbers unsupported; comparison is partial or one-sided. Missing or weak (0–9): No usable market estimate or no alternatives."
+   },
+   {
+    "label": "Business model and pricing",
+    "points": 20,
+    "detail": "Strong (17–20): Price, delivery, customer acquisition and resources fit together, and the price is justified. Developing (10–16): Parts are listed but not connected; price is weakly justified. Missing or weak (0–9): No clear way to sell, deliver or price."
+   },
+   {
+    "label": "Startup costs, unit economics and break-even",
+    "points": 25,
+    "detail": "Strong (22–25): Startup, variable and fixed costs are separated, math is correct, and the funding need and break-even can be reproduced. Developing (13–21): Some costs missing or mixed up; minor errors; assumptions unclear. Missing or weak (0–12): No break-even, or numbers cannot be followed."
+   },
+   {
+    "label": "Both growth models and downside case",
+    "points": 40,
+    "detail": "Strong (34–40): Separate $50,000 profit and $1 million revenue forecasts with volume, capacity, staffing, margin and a downside case. A model may show a loss and earn full credit if explained. Developing (20–33): Both present but capacity, staffing or downside is weak, or the math has gaps. Missing or weak (0–19): One or both models missing, or revenue treated as profit."
+   },
+   {
+    "label": "Risks, sources and unknowns",
+    "points": 10,
+    "detail": "Strong (9–10): Names the biggest assumptions and constraints, gives next tests and cites credible sources. Developing (5–8): Risks are generic or sources incomplete. Missing or weak (0–4): No risks or sources, or unlabeled invented facts."
+   }
+  ]
+ },
+ {
+  "key": "prelim_pitch",
+  "criteria": [
+   {
+    "label": "Clear initial pitch and evidence",
+    "points": 10,
+    "detail": "Strong (9–10): Customer, problem, solution and key number are clear within time and backed by evidence. Developing (5–8): Main idea comes through but evidence or structure is weak. Missing or weak (0–4): The idea is hard to follow or has no support."
+   },
+   {
+    "label": "Active use of feedback",
+    "points": 10,
+    "detail": "Strong (9–10): Records specific feedback and weighs what matters most. Developing (5–8): Records some feedback with little weighing. Missing or weak (0–4): No record, or only praise listed."
+   },
+   {
+    "label": "Specific revisions or justified decisions not to revise",
+    "points": 10,
+    "detail": "Strong (9–10): Each decision names what changed or why not, with a reason or evidence. Developing (5–8): Changes are vague or reasons thin. Missing or weak (0–4): No decisions recorded."
+   }
+  ]
+ },
+ {
+  "key": "comp1_pitch",
+  "criteria": [
+   {
+    "label": "Venture argument and evidence",
+    "points": 25,
+    "detail": "Strong (22–25): A connected argument from problem to solution, with claims supported and limits admitted. Developing (13–21): Argument has gaps or several unsupported claims. Missing or weak (0–12): No clear argument or evidence."
+   },
+   {
+    "label": "Financial/growth explanation",
+    "points": 25,
+    "detail": "Strong (22–25): Explains price, unit economics, break-even and both targets correctly, including what must be true. Developing (13–21): Shows numbers but explains them partly or with errors. Missing or weak (0–12): Money is missing or cannot be followed."
+   },
+   {
+    "label": "Clarity, visuals and timing",
+    "points": 15,
+    "detail": "Strong (13–15): Readable slides, one idea each, finishes within time. Developing (8–12): Crowded or uneven; somewhat over or under time. Missing or weak (0–7): Hard to follow or far off time."
+   },
+   {
+    "label": "Responsive Q&A",
+    "points": 15,
+    "detail": "Strong (13–15): Answers the question asked with evidence and says what is untested. Developing (8–12): Answers partly or drifts. Missing or weak (0–7): Cannot answer or invents facts."
+   }
+  ]
+ },
+ {
+  "key": "hiring",
+  "criteria": [
+   {
+    "label": "Professional materials (resume or job posting/staffing plan)",
+    "points": 20,
+    "detail": "Strong (17–20): Accurate, concise and specific; skills or role needs are tied to real work; no private contact details. Developing (10–16): Generic or incomplete in places. Missing or weak (0–9): Missing or unusable."
+   },
+   {
+    "label": "Interview preparation",
+    "points": 10,
+    "detail": "Strong (9–10): Candidates bring two work examples and questions; founders bring consistent questions and criteria. Developing (5–8): Some preparation, but incomplete. Missing or weak (0–4): No visible preparation."
+   },
+   {
+    "label": "Interview communication and evidence-based evaluation",
+    "points": 15,
+    "detail": "Strong (13–15): Listens, answers with examples, and judges others on recorded evidence. Developing (8–12): Some specific answers or notes; some impressions only. Missing or weak (0–7): Little participation or no evidence used. Getting an offer never affects this score."
+   },
+   {
+    "label": "Role-fit reflection and commitments",
+    "points": 5,
+    "detail": "Strong (5): Names a strength, a gap and a concrete commitment. Developing (3–4): General reflection. Missing or weak (0–2): Missing."
+   }
+  ]
+ },
+ {
+  "key": "company_dossier",
+  "criteria": [
+   {
+    "label": "Customer validation/evidence and documented iteration",
+    "points": 30,
+    "detail": "Strong (26–30): At least one real validation activity, recorded with limits, and changes since Competition I tied to evidence. Developing (15–25): Activity is weak or the link to changes is unclear. Missing or weak (0–14): No validation or comparable approved evidence."
+   },
+   {
+    "label": "Solution and prototype/feasibility",
+    "points": 20,
+    "detail": "Strong (17–20): A prototype, workflow or feasibility test was used and feedback or results informed a decision. Developing (10–16): Artifact exists but was barely tested. Missing or weak (0–9): No artifact or test."
+   },
+   {
+    "label": "Sales and marketing",
+    "points": 20,
+    "detail": "Strong (17–20): Channels, acquisition assumptions, repeat use and a sales forecast follow from each other. Developing (10–16): Channels listed with weak or missing numbers. Missing or weak (0–9): No sales plan."
+   },
+   {
+    "label": "Operations and staffing",
+    "points": 25,
+    "detail": "Strong (22–25): Workflow, capacity, suppliers, staffing and costs support both growth targets. Developing (13–21): Some pieces missing or capacity not checked against sales. Missing or weak (0–12): No credible way to deliver."
+   },
+   {
+    "label": "Revised financial/growth model",
+    "points": 40,
+    "detail": "Strong (34–40): Updated with new evidence; both targets, break-even, cash, base and downside cases; math checks out. Weak results honestly shown can earn full credit. Developing (20–33): Partly updated or some errors and unclear assumptions. Missing or weak (0–19): Not updated, or unusable."
+   },
+   {
+    "label": "Risks, funding and source quality",
+    "points": 15,
+    "detail": "Strong (13–15): Biggest risks, rules, ethics, funding and cash needs with credible sources. Developing (8–12): General risks or thin sources. Missing or weak (0–7): Missing."
+   }
+  ]
+ },
+ {
+  "key": "comp2_pitch",
+  "criteria": [
+   {
+    "label": "Shared venture evidence and execution",
+    "points": 25,
+    "detail": "Strong (22–25): Shows what was tested, what changed and how the company will deliver. Developing (13–21): Evidence or delivery plan is partial. Missing or weak (0–12): Little evidence or plan."
+   },
+   {
+    "label": "Shared financial/growth case",
+    "points": 20,
+    "detail": "Strong (17–20): Numbers are current, consistent and explained, with a downside. Developing (10–16): Some inconsistencies or thin explanation. Missing or weak (0–9): Missing or contradictory."
+   },
+   {
+    "label": "Shared organization and visuals",
+    "points": 10,
+    "detail": "Strong (9–10): Logical order, smooth handoffs, readable visuals, within time. Developing (5–8): Uneven order, visuals or timing. Missing or weak (0–4): Disorganized."
+   },
+   {
+    "label": "Individual delivery/contribution and Q&A",
+    "points": 15,
+    "detail": "Strong (13–15): Presents or answers with real command of the work, including beyond own part. Developing (8–12): Knows own part but struggles beyond it. Missing or weak (0–7): No meaningful contribution."
+   }
+  ]
+ },
+ {
+  "key": "contribution2",
+  "criteria": [
+   {
+    "label": "Documented work and ownership",
+    "points": 15,
+    "detail": "Strong (13–15): Specific tasks owned, each with proof. Developing (8–12): Some tasks or proof missing. Missing or weak (0–7): No record of own work."
+   },
+   {
+    "label": "Collaborative follow-through",
+    "points": 10,
+    "detail": "Strong (9–10): Shows commitments met, and misses communicated and fixed. Developing (5–8): Follow-through partly shown. Missing or weak (0–4): Not shown."
+   },
+   {
+    "label": "Individual explanation of decisions",
+    "points": 5,
+    "detail": "Strong (5): Explains a decision of their own and the reason. Developing (3–4): Decision named with little reason. Missing or weak (0–2): Missing."
+   }
+  ]
+ },
+ {
+  "key": "final_proposal",
+  "criteria": [
+   {
+    "label": "Opportunity, market and competition",
+    "points": 25,
+    "detail": "Strong (22–25): Clear customer and demand evidence, reachable market and honest comparison. Developing (13–21): Partly supported. Missing or weak (0–12): Unclear or unsupported."
+   },
+   {
+    "label": "Product/validation and iteration",
+    "points": 25,
+    "detail": "Strong (22–25): Refined offer with validation results, their limits, changes made and a proof of concept. Developing (13–21): Some testing or iteration, weakly connected. Missing or weak (0–12): No validation or demonstration."
+   },
+   {
+    "label": "Sales/growth strategy",
+    "points": 20,
+    "detail": "Strong (17–20): Price, sales process, acquisition and growth assumptions fit the market. Developing (10–16): Strategy is general. Missing or weak (0–9): Missing."
+   },
+   {
+    "label": "Operations/staffing and implementation",
+    "points": 25,
+    "detail": "Strong (22–25): Roadmap with people, resources, timing, owners, quality and capacity. Developing (13–21): Roadmap has gaps. Missing or weak (0–12): No workable plan."
+   },
+   {
+    "label": "Financial modeling, funding and scaling",
+    "points": 40,
+    "detail": "Strong (34–40): Startup and recurring costs, both targets, break-even, cash, payroll, base and downside, and a funding path that matches. Developing (20–33): Mostly complete with errors or weak assumptions. Missing or weak (0–19): Major pieces missing or unreliable."
+   },
+   {
+    "label": "Risks, ethics, sources and remaining unknowns",
+    "points": 15,
+    "detail": "Strong (13–15): Specific risks and responses, rules, sources, unknowns and a clear ask or next step. Developing (8–12): General or incomplete. Missing or weak (0–7): Missing."
+   }
+  ]
+ },
+ {
+  "key": "final_pitch",
+  "criteria": [
+   {
+    "label": "Shared evidence and value proposition",
+    "points": 25,
+    "detail": "Strong (22–25): The panel can see who needs it, why, and what proves it. Developing (13–21): Value is clear but proof is thin. Missing or weak (0–12): Value or proof is unclear."
+   },
+   {
+    "label": "Shared financial/growth case",
+    "points": 25,
+    "detail": "Strong (22–25): Credible, consistent numbers with the key assumption and downside stated. Developing (13–21): Some gaps or unexplained numbers. Missing or weak (0–12): Missing or contradictory."
+   },
+   {
+    "label": "Shared implementation and risk",
+    "points": 20,
+    "detail": "Strong (17–20): Realistic steps, owners and responses to the biggest risks. Developing (10–16): General plan or risks. Missing or weak (0–9): Missing."
+   },
+   {
+    "label": "Shared visual communication, timing and coordination",
+    "points": 10,
+    "detail": "Strong (9–10): Clear visuals, smooth handoffs, within 12 minutes. Developing (5–8): Uneven visuals, handoffs or timing. Missing or weak (0–4): Disorganized."
+   },
+   {
+    "label": "Individual substantive delivery and Q&A",
+    "points": 20,
+    "detail": "Strong (17–20): Delivers a real section and answers with evidence. Developing (10–16): Limited delivery or answers. Missing or weak (0–9): No meaningful part."
+   }
+  ]
+ },
+ {
+  "key": "contribution3",
+  "criteria": [
+   {
+    "label": "Evidence of individual work and ownership",
+    "points": 25,
+    "detail": "Strong (22–25): Specific work owned with proof. Developing (13–21): Some work or proof missing. Missing or weak (0–12): No record."
+   },
+   {
+    "label": "Collaboration and follow-through",
+    "points": 15,
+    "detail": "Strong (13–15): Shows how work was coordinated, delivered and repaired when late. Developing (8–12): Partly shown. Missing or weak (0–7): Not shown."
+   },
+   {
+    "label": "Explanation of decisions and feedback response",
+    "points": 10,
+    "detail": "Strong (9–10): Explains decisions and what feedback changed, or why it did not. Developing (5–8): Little reasoning. Missing or weak (0–4): Missing."
+   }
+  ]
+ },
+ {
+  "key": "portfolio",
+  "criteria": [
+   {
+    "label": "Founder-stage evidence and learning",
+    "points": 20,
+    "detail": "Strong (17–20): Shows the first concept, evidence and what Competition I taught. Developing (10–16): Mostly summary. Missing or weak (0–9): Missing."
+   },
+   {
+    "label": "Professional growth and documented contributions",
+    "points": 30,
+    "detail": "Strong (26–30): Hiring materials, roles and contributions with proof, plus a feedback-driven revision. Developing (15–25): Some items or proof missing. Missing or weak (0–14): Little evidence."
+   },
+   {
+    "label": "Analysis of venture evolution and tradeoffs",
+    "points": 30,
+    "detail": "Strong (26–30): Explains why the business changed, with a financial tradeoff, a risk and an open question. Developing (15–25): Describes changes without much analysis. Missing or weak (0–14): No analysis."
+   },
+   {
+    "label": "Mindset reflection and actionable next step",
+    "points": 20,
+    "detail": "Strong (17–20): Ties traits to real moments and names an evidence-based next step. Developing (10–16): General reflection or vague next step. Missing or weak (0–9): Missing."
+   }
+  ]
+ }
+]
