@@ -8,3 +8,4 @@ The course text lives in the app's database, not in code.
 
 Point values, rubric criterion names, score ranges, due dates and formats were not changed.
 - `restore-removed-templates.sql`: puts back the 15 template entries removed at the teacher's request.
+- `restore-titles.sql`: puts back the "Class #" titles. Later wording changes (the word "class" in work text) are undone by `restore-original.sql`.
