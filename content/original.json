@@ -1,0 +1,2423 @@
+{
+ "deliverables": {
+  "class_01": {
+   "due_date": "2027-01-06",
+   "instructions": "## What we do in class\n\nKick off the accelerator. Meet the three growth benchmarks and how competitions and hiring work, then brainstorm, compare and choose your venture.\n\n## What to hand in\n\nA one-page concept and why you chose it.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_01",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_01",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 1: A one-page concept and why you chose it"
+  },
+  "class_02": {
+   "due_date": "2027-01-08",
+   "instructions": "## What we do in class\n\nTell a problem apart from a solution. Name your target customer, show the problem is real, write your value proposition and list what you are assuming.\n\n## What to hand in\n\nYour customer and problem statement.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_02",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_02",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 2: Your customer and problem statement"
+  },
+  "class_03": {
+   "due_date": "2027-01-12",
+   "instructions": "## What we do in class\n\nSize the market you can actually reach. Research customers, what they would pay, trends and demand, and plan how to talk to them ethically.\n\n## What to hand in\n\nMarket notes and your research plan.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_03",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_03",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 3: Market notes and your research plan"
+  },
+  "class_04": {
+   "due_date": "2027-01-14",
+   "instructions": "## What we do in class\n\nCompare direct and indirect alternatives to your idea. Map what makes you different, your business model, your channels and your customer's journey.\n\n## What to hand in\n\nA competitor matrix and your business model.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_04",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_04",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 4: A competitor matrix and your business model"
+  },
+  "class_05": {
+   "due_date": "2027-01-19",
+   "instructions": "## What we do in class\n\nEstimate your startup money, fixed and variable costs, unit economics, price and break-even. Build the first version of your model.\n\n## What to hand in\n\nYour startup budget and break-even.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_05",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_05",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 5: Your startup budget and break-even"
+  },
+  "class_06": {
+   "due_date": "2027-01-21",
+   "instructions": "## What we do in class\n\nWork backwards from $50K in annual profit: how much would you need to sell? Test your workload, cash needs and pay.\n\n## What to hand in\n\nYour founder-stage projection.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_06",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_06",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 6: Your founder-stage projection"
+  },
+  "class_07": {
+   "due_date": "2027-01-25",
+   "instructions": "## What we do in class\n\nModel $1M in annual sales as price times volume. Work out staff, capacity, marketing costs and profit, then test a bad year.\n\n## What to hand in\n\nYour growth-stage projection.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_07",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_07",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 7: Your growth-stage projection"
+  },
+  "class_08": {
+   "due_date": "2027-01-27",
+   "instructions": "## What we do in class\n\nPreliminary pitches, first group. Give classmates feedback backed by evidence. If you are not pitching today, test your own assumptions.\n\n## What to hand in\n\nYour draft pitch and the feedback.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_08",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_08",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 8: Your draft pitch and the feedback"
+  },
+  "class_09": {
+   "due_date": "2027-02-01",
+   "instructions": "## What we do in class\n\nPreliminary pitches, second group. Compare the feedback you got and pick the changes that will matter most.\n\n## What to hand in\n\nYour draft pitch and revision priorities.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_09",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_09",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 9: Your draft pitch and revision priorities"
+  },
+  "class_10": {
+   "due_date": "2027-02-03",
+   "instructions": "## What we do in class\n\nFlexible revision time (late opening). Meet one on one, fix weak spots in your evidence and model, and improve your visuals.\n\n## What to hand in\n\nA revised financial model and claim.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_10",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_10",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Class 10: A revised financial model and claim"
+  },
+  "founder_plan": {
+   "due_date": "2027-02-05",
+   "instructions": "Submit a written plan, a financial workbook (or clearly labeled calculation tables) and your pitch deck. Clarity matters more than page count. Use headings and purposeful graphics, and include source links and assumptions.\n\n- **Opportunity:** problem evidence, target customer, value proposition, differentiation\n- **Market:** customer research, competitors and substitutes, demand assumptions and how you will test them\n- **Business model:** product or service, price, delivery, customer acquisition, resources\n- **Startup viability:** startup costs, funding need, unit economics, recurring costs, break-even\n- **Growth model:** separate annual forecasts for $50,000 profit and $1 million revenue, with capacity, staffing, margins and a downside case\n- **Risk and responsible action:** biggest assumptions, ethics or constraints, next validation steps, credible sources",
+   "key": "founder_plan",
+   "locked": false,
+   "published": true,
+   "rubric_key": "founder_plan",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Milestone I: Individual venture plan"
+  },
+  "prelim_revision": {
+   "due_date": "2027-02-05",
+   "instructions": "Pitch for four minutes, then take two minutes of feedback (Jan 27 or Feb 1). Submit a short revision record with the concrete changes you made, or why you decided not to change something. A summary of praise does not count.",
+   "key": "prelim_revision",
+   "locked": false,
+   "published": true,
+   "rubric_key": "prelim_pitch",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Preliminary pitch and revision record"
+  },
+  "comp1_pitch": {
+   "due_date": "2027-02-09",
+   "instructions": "Six minutes to pitch, two minutes of Q&A. You present Feb 9 or Feb 11. Your deck is locked on Feb 5 so both groups are comparable; only approved logistical edits after that.",
+   "key": "comp1_pitch",
+   "locked": false,
+   "published": true,
+   "rubric_key": "comp1_pitch",
+   "scope": "individual",
+   "stage_key": "founders",
+   "title": "Competition I pitch"
+  },
+  "class_14": {
+   "due_date": "2027-02-18",
+   "instructions": "## What we do in class\n\nCareers workshop. Candidates: build a one-page resume, name your strengths and look at the companies. Founders: define the work you need and write a job description and interview questions. Everyone prepares to interview.\n\n## What to hand in\n\nYour resume or job description, and interview prep.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_14",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_14",
+   "scope": "individual",
+   "stage_key": "hiring1",
+   "title": "Class 14: Your resume or job description, and interview prep"
+  },
+  "hiring1": {
+   "due_date": "2027-02-22",
+   "instructions": "**Candidates:** a one-page resume with real skills and achievements (no private contact details), plus two examples of past work told as situation, action, result.\n\n**Founders:** a short company profile and job description with responsibilities, essential skills, expected work and interview criteria.\n\nEveryone prepares interview answers and questions, and finishes with a role-fit reflection.",
+   "key": "hiring1",
+   "locked": false,
+   "published": true,
+   "rubric_key": "hiring",
+   "scope": "individual",
+   "stage_key": "hiring1",
+   "title": "Hiring Event I materials"
+  },
+  "class_16": {
+   "due_date": "2027-02-24",
+   "instructions": "## What we do in class\n\nCompany kickoff. Share your earlier evidence and feedback, divide up responsibilities, weigh competing assumptions and agree how you will work and by when.\n\n## What to hand in\n\nYour team charter and revision priorities.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_16",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_16",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 16: Your team charter and revision priorities"
+  },
+  "class_17": {
+   "due_date": "2027-02-26",
+   "instructions": "## What we do in class\n\nCustomer discovery. Pick your riskiest assumption, design an interview, survey, observation or experiment to test it, and decide what success looks like.\n\n## What to hand in\n\nYour validation plan and data collection.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_17",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_17",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 17: Your validation plan and data collection"
+  },
+  "class_18": {
+   "due_date": "2027-03-02",
+   "instructions": "## What we do in class\n\nBuild the smallest useful prototype, mockup, demo or service walkthrough. Use the feedback to change an important decision.\n\n## What to hand in\n\nYour test piece and notes on what changed.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_18",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_18",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 18: Your test piece and notes on what changed"
+  },
+  "class_19": {
+   "due_date": "2027-03-04",
+   "instructions": "## What we do in class\n\nMap how customers will find you: who you can reach, which channel to test, how many buy and come back, what it costs and your sales targets.\n\n## What to hand in\n\nYour sales and marketing model.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_19",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_19",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 19: Your sales and marketing model"
+  },
+  "class_20": {
+   "due_date": "2027-03-08",
+   "instructions": "## What we do in class\n\nMap how you will deliver: operations, suppliers, bottlenecks and capacity. Check your sales forecast against what you can really produce.\n\n## What to hand in\n\nYour operations and capacity map.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_20",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_20",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 20: Your operations and capacity map"
+  },
+  "class_21": {
+   "due_date": "2027-03-10",
+   "instructions": "## What we do in class\n\nPlan your staffing: who does what, schedules, the full cost of payroll and capacity. Decide when to hire and what the founder hands off.\n\n## What to hand in\n\nYour staffing and cost plan.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_21",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_21",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 21: Your staffing and cost plan"
+  },
+  "class_22": {
+   "due_date": "2027-03-15",
+   "instructions": "## What we do in class\n\nLook into funding, cash needs, business structure, liability, ethics and the rules for your industry.\n\n## What to hand in\n\nYour risk and funding memo.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_22",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_22",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 22: Your risk and funding memo"
+  },
+  "class_23": {
+   "due_date": "2027-03-17",
+   "instructions": "## What we do in class\n\nUpdate your projections with new evidence. Compare the $50K and $1M cases, including a bad year, and check your assumptions and math.\n\n## What to hand in\n\nYour revised financial workbook.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_23",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_23",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Class 23: Your revised financial workbook"
+  },
+  "company_dossier": {
+   "due_date": "2027-03-19",
+   "instructions": "An updated business plan, evidence log, financial workbook and competition deck, with at least one documented market-validation activity and one prototype, service workflow or feasibility test.\n\n- What changed since Competition I, and the evidence that justified it\n- Customer evidence, target market, solution, prototype or test, feedback and revisions\n- Sales channels, acquisition assumptions, repeat use and a plausible sales forecast\n- Workflow, capacity, suppliers, staffing and costs at both growth thresholds\n- Break-even and profit projections, base and downside cases, funding and cash needs\n- Biggest risks, regulatory research, ethics, and each person's contribution",
+   "key": "company_dossier",
+   "locked": false,
+   "published": true,
+   "rubric_key": "company_dossier",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Milestone II: Company development dossier"
+  },
+  "comp2_pitch": {
+   "due_date": "2027-03-23",
+   "instructions": "Ten minutes to pitch, six minutes of Q&A. You present Mar 23 or Mar 25. Every team member contributes to delivery or Q&A.",
+   "key": "comp2_pitch",
+   "locked": false,
+   "published": true,
+   "rubric_key": "comp2_pitch",
+   "scope": "team",
+   "stage_key": "companies",
+   "title": "Competition II pitch"
+  },
+  "contrib2": {
+   "due_date": "2027-03-25",
+   "instructions": "Document the work you owned, how you followed through with your team, and the reasoning behind your own decisions.",
+   "key": "contrib2",
+   "locked": false,
+   "published": true,
+   "rubric_key": "contribution2",
+   "scope": "individual",
+   "stage_key": "companies",
+   "title": "Phase II contribution record"
+  },
+  "class_27": {
+   "due_date": "2027-04-05",
+   "instructions": "## What we do in class\n\nGet ready to hire again. Finalist companies: review your gaps, staff and goals. Candidates: add your real project work to your resume. Everyone prepares interviews backed by evidence.\n\n## What to hand in\n\nYour updated resume, or staffing plan and job posting.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_27",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_27",
+   "scope": "individual",
+   "stage_key": "hiring2",
+   "title": "Class 27: Your updated resume, or staffing plan and job posting"
+  },
+  "class_28": {
+   "due_date": "2027-04-07",
+   "instructions": "## What we do in class\n\nHiring Event II. Explore openings, interview, share private preferences and settle into your teacher-approved team.\n\n## What to hand in\n\nYour final team chart and role commitments.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_28",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_28",
+   "scope": "team",
+   "stage_key": "hiring2",
+   "title": "Class 28: Your final team chart and role commitments"
+  },
+  "hiring2": {
+   "due_date": "2027-04-07",
+   "instructions": "Candidates update their resume with real project accomplishments. Finalist companies post their staffing plan and roles. Finish with a reflection on professional growth and role fit.",
+   "key": "hiring2",
+   "locked": false,
+   "published": true,
+   "rubric_key": "hiring",
+   "scope": "individual",
+   "stage_key": "hiring2",
+   "title": "Hiring Event II materials"
+  },
+  "class_29": {
+   "due_date": "2027-04-09",
+   "instructions": "## What we do in class\n\nReset your company plan. Welcome new teammates, act on the judges' feedback, set goals and milestones and divide the work.\n\n## What to hand in\n\nYour team charter and who owns what.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_29",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_29",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 29: Your team charter and who owns what"
+  },
+  "class_30": {
+   "due_date": "2027-04-13",
+   "instructions": "## What we do in class\n\nRevisit your product, value proposition, business model and edge. Fix anything that does not match between your plan and your model.\n\n## What to hand in\n\nYour refined business model.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_30",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_30",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 30: Your refined business model"
+  },
+  "class_31": {
+   "due_date": "2027-04-15",
+   "instructions": "## What we do in class\n\nStrengthen your proof. Do more market validation, improve your prototype or service test, and record both the results and their limits.\n\n## What to hand in\n\nYour validation and test evidence.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_31",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_31",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 31: Your validation and test evidence"
+  },
+  "class_32": {
+   "due_date": "2027-04-19",
+   "instructions": "## What we do in class\n\nBuild your roadmap: resources, process, hires, how you win customers, timing, dependencies and launch milestones.\n\n## What to hand in\n\nAn action plan with an owner for each step.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_32",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_32",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 32: An action plan with an owner for each step"
+  },
+  "class_33": {
+   "due_date": "2027-04-21",
+   "instructions": "## What we do in class\n\nAudit your numbers: revenue, expenses, unit economics, break-even, capacity and base and bad-year cases. Update your cash needs.\n\n## What to hand in\n\nYour financial workbook audit.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_33",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_33",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 33: Your financial workbook audit"
+  },
+  "class_34": {
+   "due_date": "2027-04-23",
+   "instructions": "## What we do in class\n\nCompare ways to fund your company, what you need, how you would use it and your milestones. Decide on a specific, reasonable ask or next step.\n\n## What to hand in\n\nYour funding and use-of-funds plan.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_34",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_34",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 34: Your funding and use-of-funds plan"
+  },
+  "class_35": {
+   "due_date": "2027-04-27",
+   "instructions": "## What we do in class\n\nStress-test your company: bottlenecks, competitors, ethics, legal requirements and money risks. Plan how to handle each.\n\n## What to hand in\n\nYour risk register and backup plan.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_35",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_35",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 35: Your risk register and backup plan"
+  },
+  "class_36": {
+   "due_date": "2027-04-29",
+   "instructions": "## What we do in class\n\nAssemble your final business plan. Cross-check forecasts, market proof, growth assumptions and sources.\n\n## What to hand in\n\nA draft of your business plan.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_36",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_36",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 36: A draft of your business plan"
+  },
+  "class_37": {
+   "due_date": "2027-05-04",
+   "instructions": "## What we do in class\n\nBuild your pitch deck: problem, evidence, solution, economics, growth, team, risk and a clear next step.\n\n## What to hand in\n\nA draft of your final deck.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_37",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_37",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 37: A draft of your final deck"
+  },
+  "class_38": {
+   "due_date": "2027-05-06",
+   "instructions": "## What we do in class\n\nMock industry panel. Rehearse on the clock, take hard questions, get scored on the final rubric and decide what to change.\n\n## What to hand in\n\nMock pitch feedback.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_38",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_38",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Class 38: Mock pitch feedback"
+  },
+  "final_proposal": {
+   "due_date": "2027-05-10",
+   "instructions": "One coherent proposal, an editable financial model, a final pitch deck and supporting evidence. Real sales, outside funding and legal formation are not required.\n\n- Executive summary, customer opportunity, demand evidence, competitors, value proposition\n- Refined offer, validation results, iteration, and a demonstration or proof of concept\n- Business model, price, sales process, acquisition, market size, growth assumptions\n- Implementation roadmap: people, resources, timeline, responsibilities, quality, capacity\n- Financial projections: startup and recurring costs, the $50,000 profit and $1 million revenue scenarios, break-even, cash, payroll, base and downside cases\n- Funding or self-funded path, use of funds and milestones\n- Risks, ethics and regulation, sources, remaining unknowns\n- Team contribution record, clear charts, and a specific ask or next step",
+   "key": "final_proposal",
+   "locked": false,
+   "published": true,
+   "rubric_key": "final_proposal",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Milestone III: Final business proposal"
+  },
+  "final_pitch": {
+   "due_date": "2027-05-12",
+   "instructions": "Twelve minutes to pitch, six minutes of Q&A in front of industry professionals. Proposed date May 12 (backup May 14).",
+   "key": "final_pitch",
+   "locked": false,
+   "published": true,
+   "rubric_key": "final_pitch",
+   "scope": "team",
+   "stage_key": "finalists",
+   "title": "Final pitch to the industry panel"
+  },
+  "class_41": {
+   "due_date": "2027-05-14",
+   "instructions": "## What we do in class\n\nGo over the panel's feedback, compare what changed across rounds and choose your next test or action. Backup event date if needed.\n\n## What to hand in\n\nYour response to the panel.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_41",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_41",
+   "scope": "team",
+   "stage_key": "closure",
+   "title": "Class 41: Your response to the panel"
+  },
+  "class_42": {
+   "due_date": "2027-05-18",
+   "instructions": "## What we do in class\n\nPortfolio workshop. Organize the evidence from your work as a founder and in your company.\n\n## What to hand in\n\nA draft of your portfolio and reflection.\n\nWrite it in the notes box or add a link to your work.\n\nThis class hand-in is worth 10 points.",
+   "key": "class_42",
+   "locked": false,
+   "published": true,
+   "rubric_key": "class_42",
+   "scope": "individual",
+   "stage_key": "closure",
+   "title": "Class 42: A draft of your portfolio and reflection"
+  },
+  "contrib3": {
+   "due_date": "2027-05-20",
+   "instructions": "Evidence of your own work and ownership, collaboration and follow-through, and how you responded to feedback.",
+   "key": "contrib3",
+   "locked": false,
+   "published": true,
+   "rubric_key": "contribution3",
+   "scope": "individual",
+   "stage_key": "closure",
+   "title": "Phase III contribution record"
+  },
+  "portfolio": {
+   "due_date": "2027-05-20",
+   "instructions": "- Your original founder concept and what you learned from research, modeling and Competition I\n- Professional growth: resume or hiring materials, roles, contributions, decisions, collaboration, and at least one feedback-driven revision\n- How the business changed, including one financial tradeoff, one risk and one open question\n- What you would do differently, and an evidence-based next step for a future venture",
+   "key": "portfolio",
+   "locked": false,
+   "published": true,
+   "rubric_key": "portfolio",
+   "scope": "individual",
+   "stage_key": "closure",
+   "title": "Individual final portfolio"
+  }
+ },
+ "rubrics": {
+  "class_01": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Compares at least three ideas on the same points. Developing (2–3): Lists ideas but compares them unevenly. Missing or weak (0–1): Only one idea.",
+     "label": "Ideas compared",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says who it serves and what it does in a sentence or two. Developing (2): The customer or the offer is vague. Missing or weak (0–1): No clear concept.",
+     "label": "Clear concept",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Ties the choice to skill, evidence or a doable test. Developing (2): Mostly says the idea is liked. Missing or weak (0–1): No reason.",
+     "label": "Reason for choosing",
+     "points": 3
+    }
+   ],
+   "key": "class_01",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 1: A one-page concept and why you chose it"
+  },
+  "class_02": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Describes a specific problem for a specific customer, without naming the solution as the problem. Developing (2–3): Problem or customer is broad. Missing or weak (0–1): Describes only a product.",
+     "label": "Problem and customer",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says why this is better for that customer. Developing (2): Benefit is generic. Missing or weak (0–1): No value stated.",
+     "label": "Value proposition",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Lists testable assumptions, riskiest first. Developing (2): Lists assumptions that are hard to test. Missing or weak (0–1): No assumptions.",
+     "label": "Assumptions",
+     "points": 3
+    }
+   ],
+   "key": "class_02",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 2: Your customer and problem statement"
+  },
+  "class_03": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Narrows to a market that can be served, with each step shown and labeled. Developing (2–3): Gives a total with little narrowing. Missing or weak (0–1): No estimate.",
+     "label": "Reachable market",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says whom to ask, what to ask and how many. Developing (2): Plan is general. Missing or weak (0–1): No plan.",
+     "label": "Research plan",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Covers consent and privacy, and marks sources or assumptions. Developing (2): Covers only part of this. Missing or weak (0–1): Neither.",
+     "label": "Ethics and sources",
+     "points": 3
+    }
+   ],
+   "key": "class_03",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 3: Market notes and your research plan"
+  },
+  "class_04": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Includes direct and indirect alternatives, including doing nothing. Developing (2–3): Only direct competitors. Missing or weak (0–1): No comparison.",
+     "label": "Comparison",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Shows what is sold, how it is paid for and how customers are reached. Developing (2): One part is missing. Missing or weak (0–1): No model.",
+     "label": "Business model",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): The difference matters to the customer and the journey is step by step. Developing (2): Difference or steps are vague. Missing or weak (0–1): Neither.",
+     "label": "Difference and journey",
+     "points": 3
+    }
+   ],
+   "key": "class_04",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 4: A competitor matrix and your business model"
+  },
+  "class_05": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Separates startup, fixed and variable costs and lists what is in each. Developing (2–3): Some costs are missing or mixed up. Missing or weak (0–1): No cost list.",
+     "label": "Costs",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Shows price minus variable cost and why the price was chosen. Developing (2): Math shown with no reason for the price. Missing or weak (0–1): No unit math.",
+     "label": "Unit economics and price",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Correct calculation with the formula shown. Developing (2): Small errors or steps hidden. Missing or weak (0–1): No break-even.",
+     "label": "Break-even",
+     "points": 3
+    }
+   ],
+   "key": "class_05",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 5: Your startup budget and break-even"
+  },
+  "class_06": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Works back from the profit target with the math shown. Developing (2–3): Math is incomplete. Missing or weak (0–1): No calculation.",
+     "label": "Sales needed",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Tests whether one founder can do it and what they earn. Developing (2): Covers only one of these. Missing or weak (0–1): Not covered.",
+     "label": "Workload, cash and pay",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Shows a lower-sales case and what it means. Developing (2): Gives a number without meaning. Missing or weak (0–1): No bad case.",
+     "label": "Bad case",
+     "points": 3
+    }
+   ],
+   "key": "class_06",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 6: Your founder-stage projection"
+  },
+  "class_07": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Shows how sales reach $1M with stated assumptions. Developing (2–3): Assumptions are unclear. Missing or weak (0–1): Only states $1M.",
+     "label": "Price times volume",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Links jobs to people and includes marketing and other costs. Developing (2): Some major costs are missing. Missing or weak (0–1): No costs.",
+     "label": "Staff, capacity and costs",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Tests a worse case and states the result honestly. Developing (2): Test is shallow. Missing or weak (0–1): No test.",
+     "label": "Bad year",
+     "points": 3
+    }
+   ],
+   "key": "class_07",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 7: Your growth-stage projection"
+  },
+  "class_08": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Covers problem, solution and money in a clear order. Developing (2–3): Parts are missing or out of order. Missing or weak (0–1): No draft.",
+     "label": "Draft pitch",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Records specific comments. Developing (2): Notes are vague. Missing or weak (0–1): None recorded.",
+     "label": "Feedback collected",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Specific, backed by evidence and useful. Developing (2): Kind but general. Missing or weak (0–1): None, or unkind.",
+     "label": "Feedback given",
+     "points": 3
+    }
+   ],
+   "key": "class_08",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 8: Your draft pitch and the feedback"
+  },
+  "class_09": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Groups comments and weighs them. Developing (2–3): Lists without comparing. Missing or weak (0–1): Missing.",
+     "label": "Compared feedback",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Picks the changes that matter most, in order. Developing (2): Tries to change everything. Missing or weak (0–1): No priorities.",
+     "label": "Priorities",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Explains each choice, including what stays. Developing (2): Reasons are thin. Missing or weak (0–1): No reasons.",
+     "label": "Reasons",
+     "points": 3
+    }
+   ],
+   "key": "class_09",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 9: Your draft pitch and revision priorities"
+  },
+  "class_10": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Shows before and after for the model or claim. Developing (2–3): Shows only the new version. Missing or weak (0–1): No change shown.",
+     "label": "Revision",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Ties the change to evidence or a check of the math. Developing (2): Link is weak. Missing or weak (0–1): No support.",
+     "label": "Evidence",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Names what is still unproven and a next step. Developing (2): Names it without a step. Missing or weak (0–1): Claims nothing is weak.",
+     "label": "Open weakness",
+     "points": 3
+    }
+   ],
+   "key": "class_10",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 10: A revised financial model and claim"
+  },
+  "class_14": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Specific, with proof or clear duties, on one page. Developing (2–3): General statements. Missing or weak (0–1): Missing.",
+     "label": "Resume or job description",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Real examples with what was done and the result. Developing (2): Examples are thin. Missing or weak (0–1): None.",
+     "label": "Interview questions or stories",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Matches skills to the work honestly, with a growth goal. Developing (2): Fit is assumed. Missing or weak (0–1): Not addressed.",
+     "label": "Fit",
+     "points": 3
+    }
+   ],
+   "key": "class_14",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 14: Your resume or job description, and interview prep"
+  },
+  "class_16": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Every job has one owner. Developing (2–3): Some work has no owner. Missing or weak (0–1): No roles.",
+     "label": "Roles",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says how and when the team meets and handles problems. Developing (2): Agreement is vague. Missing or weak (0–1): None.",
+     "label": "Working agreement",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Ranks assumptions using earlier evidence. Developing (2): Lists without ranking. Missing or weak (0–1): None.",
+     "label": "Priorities",
+     "points": 3
+    }
+   ],
+   "key": "class_16",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 16: Your team charter and revision priorities"
+  },
+  "class_17": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Picks the one that would hurt most if wrong. Developing (2–3): Picks a minor one. Missing or weak (0–1): None chosen.",
+     "label": "Riskiest assumption",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Test matches the assumption and can be done safely. Developing (2): Test only asks opinions. Missing or weak (0–1): No method.",
+     "label": "Method",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): A number and date set before testing. Developing (2): Success is loosely described. Missing or weak (0–1): None.",
+     "label": "Success line",
+     "points": 3
+    }
+   ],
+   "key": "class_17",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 17: Your validation plan and data collection"
+  },
+  "class_18": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Just enough to learn something real. Developing (2–3): Bigger than needed or too rough to test. Missing or weak (0–1): None.",
+     "label": "Smallest useful version",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Reports results, including disappointing ones. Developing (2): Reports only good news. Missing or weak (0–1): No results.",
+     "label": "What was learned",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Shows an important decision that changed, or why not. Developing (2): Change is cosmetic. Missing or weak (0–1): Not stated.",
+     "label": "Decision changed",
+     "points": 3
+    }
+   ],
+   "key": "class_18",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 18: Your test piece and notes on what changed"
+  },
+  "class_19": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Names who and one channel to test first. Developing (2–3): Lists every channel. Missing or weak (0–1): None.",
+     "label": "Customers and channel",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Shows steps with counts or labeled estimates. Developing (2): Partial funnel. Missing or weak (0–1): None.",
+     "label": "Funnel",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Gives costs, repeat and a sales target. Developing (2): One or two missing. Missing or weak (0–1): None.",
+     "label": "Costs and targets",
+     "points": 3
+    }
+   ],
+   "key": "class_19",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 19: Your sales and marketing model"
+  },
+  "class_20": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Shows every step and supplier. Developing (2–3): Steps are skipped. Missing or weak (0–1): No map.",
+     "label": "Process",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Finds the limit using timing or a labeled estimate. Developing (2): Names a limit without numbers. Missing or weak (0–1): None.",
+     "label": "Bottleneck and capacity",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Compares sales to what can be delivered and adjusts. Developing (2): Compares without adjusting. Missing or weak (0–1): No check.",
+     "label": "Forecast check",
+     "points": 3
+    }
+   ],
+   "key": "class_20",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 20: Your operations and capacity map"
+  },
+  "class_21": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Clear duties and schedule. Developing (2–3): Overlaps or gaps. Missing or weak (0–1): Missing.",
+     "label": "Who does what",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Includes taxes and benefits and matches capacity. Developing (2): Counts wages only. Missing or weak (0–1): No costs.",
+     "label": "Full payroll",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Gives a trigger for hiring and what the founder hands off. Developing (2): One of the two. Missing or weak (0–1): Neither.",
+     "label": "Hiring and handoff",
+     "points": 3
+    }
+   ],
+   "key": "class_21",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 21: Your staffing and cost plan"
+  },
+  "class_22": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Says what is needed, when and from where. Developing (2–3): Amount without timing or source. Missing or weak (0–1): None.",
+     "label": "Funding and cash",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Covers structure, liability, rules and ethics for this industry. Developing (2): Covers only some. Missing or weak (0–1): None.",
+     "label": "Legal and ethical risks",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Marks what still needs checking. Developing (2): Presents guesses as fact. Missing or weak (0–1): Unsupported.",
+     "label": "Honesty about unknowns",
+     "points": 3
+    }
+   ],
+   "key": "class_22",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 22: Your risk and funding memo"
+  },
+  "class_23": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Changes numbers because of what was found, and says so. Developing (2–3): Updates without saying why. Missing or weak (0–1): No update.",
+     "label": "Updated with evidence",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Compares $50K and $1M including a downside. Developing (2): One case missing. Missing or weak (0–1): Missing.",
+     "label": "Both cases and a bad year",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Totals agree and assumptions are listed. Developing (2): Some errors or hidden assumptions. Missing or weak (0–1): Cannot be checked.",
+     "label": "Math and assumptions",
+     "points": 3
+    }
+   ],
+   "key": "class_23",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 23: Your revised financial workbook"
+  },
+  "class_27": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Company shows gaps from goals, or candidate adds real project work. Developing (2–3): General claims. Missing or weak (0–1): Missing.",
+     "label": "Gaps or experience",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Specific and current. Developing (2): Thin or out of date. Missing or weak (0–1): Missing.",
+     "label": "Posting or resume",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Prepares examples or questions backed by evidence. Developing (2): Opinions only. Missing or weak (0–1): None.",
+     "label": "Interview evidence",
+     "points": 3
+    }
+   ],
+   "key": "class_27",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 27: Your updated resume, or staffing plan and job posting"
+  },
+  "class_28": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Shows everyone and their area. Developing (2–3): Incomplete. Missing or weak (0–1): Missing.",
+     "label": "Team chart",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Each person has a specific, dated commitment. Developing (2): Commitments are general. Missing or weak (0–1): None.",
+     "label": "Commitments",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Important work has an owner and a backup. Developing (2): Some gaps. Missing or weak (0–1): Not considered.",
+     "label": "Coverage",
+     "points": 3
+    }
+   ],
+   "key": "class_28",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 28: Your final team chart and role commitments"
+  },
+  "class_29": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Every area has an owner, including new members. Developing (2–3): Some unclear. Missing or weak (0–1): Missing.",
+     "label": "Ownership",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Turns feedback into actions. Developing (2): Mentions it without action. Missing or weak (0–1): Ignored.",
+     "label": "Judge feedback",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Measurable and dated. Developing (2): Vague. Missing or weak (0–1): None.",
+     "label": "Goals and milestones",
+     "points": 3
+    }
+   ],
+   "key": "class_29",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 29: Your team charter and who owns what"
+  },
+  "class_30": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Product, customer, value and revenue are clear. Developing (2–3): One part unclear. Missing or weak (0–1): Missing.",
+     "label": "Model",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says why customers would choose it. Developing (2): Generic edge. Missing or weak (0–1): None.",
+     "label": "Edge",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Finds and fixes mismatches between plan and model. Developing (2): Some remain. Missing or weak (0–1): Not checked.",
+     "label": "Consistency",
+     "points": 3
+    }
+   ],
+   "key": "class_30",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 30: Your refined business model"
+  },
+  "class_31": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Adds new tests beyond the earlier round. Developing (2–3): Repeats old evidence. Missing or weak (0–1): None.",
+     "label": "More proof",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Records numbers and feedback clearly. Developing (2): Loose summary. Missing or weak (0–1): None.",
+     "label": "Results",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): States what the evidence cannot show. Developing (2): Brief or partial. Missing or weak (0–1): Not stated.",
+     "label": "Limits",
+     "points": 3
+    }
+   ],
+   "key": "class_31",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 31: Your validation and test evidence"
+  },
+  "class_32": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Each step has one owner. Developing (2–3): Some unowned. Missing or weak (0–1): No plan.",
+     "label": "Steps and owners",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Order is realistic and dependencies are shown. Developing (2): Dates without dependencies. Missing or weak (0–1): No timing.",
+     "label": "Timing and dependencies",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Covers resources, hires and customers. Developing (2): Important parts missing. Missing or weak (0–1): None.",
+     "label": "Launch milestones",
+     "points": 3
+    }
+   ],
+   "key": "class_32",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 32: An action plan with an owner for each step"
+  },
+  "class_33": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Numbers recalculate and match across sheets. Developing (2–3): Small errors remain. Missing or weak (0–1): Not checked.",
+     "label": "Accuracy",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Audits revenue, costs, unit economics, break-even, capacity and both cases. Developing (2): Some skipped. Missing or weak (0–1): Little audited.",
+     "label": "Coverage",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Lists what was fixed and updates cash need. Developing (2): Lists one of them. Missing or weak (0–1): Neither.",
+     "label": "Findings and cash need",
+     "points": 3
+    }
+   ],
+   "key": "class_33",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 33: Your financial workbook audit"
+  },
+  "class_34": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Compares ways to fund with trade-offs. Developing (2–3): Lists without comparing. Missing or weak (0–1): One, unexplained.",
+     "label": "Options",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Itemized and adds up. Developing (2): Rough amounts. Missing or weak (0–1): None.",
+     "label": "Use of funds",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Reasonable ask tied to what it will prove. Developing (2): Ask with a vague goal. Missing or weak (0–1): No ask.",
+     "label": "Ask and milestone",
+     "points": 3
+    }
+   ],
+   "key": "class_34",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 34: Your funding and use-of-funds plan"
+  },
+  "class_35": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Covers operations, competitors, ethics, legal and money. Developing (2–3): Narrow range. Missing or weak (0–1): Few or none.",
+     "label": "Range of risks",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Says which matter most and why. Developing (2): All treated alike. Missing or weak (0–1): No weighting.",
+     "label": "Judgment",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Each major risk has an action. Developing (2): Plans are vague. Missing or weak (0–1): None.",
+     "label": "Backup plans",
+     "points": 3
+    }
+   ],
+   "key": "class_35",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 35: Your risk register and backup plan"
+  },
+  "class_36": {
+   "criteria": [
+    {
+     "detail": "Strong (4): All main sections present. Developing (2–3): Gaps remain. Missing or weak (0–1): Mostly missing.",
+     "label": "Complete draft",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Forecasts, proof and assumptions agree. Developing (2): Some conflicts. Missing or weak (0–1): Not checked.",
+     "label": "Cross-check",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Claims are sourced or labeled assumptions. Developing (2): Partly. Missing or weak (0–1): Unsupported.",
+     "label": "Sources",
+     "points": 3
+    }
+   ],
+   "key": "class_36",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 36: A draft of your business plan"
+  },
+  "class_37": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Covers problem, evidence, solution, economics, growth, team and risk in order. Developing (2–3): Some missing. Missing or weak (0–1): No clear story.",
+     "label": "Story",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): One point each and readable. Developing (2): Crowded. Missing or weak (0–1): Unreadable or missing.",
+     "label": "Slides",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Clear, specific ask or action. Developing (2): Vague. Missing or weak (0–1): None.",
+     "label": "Next step",
+     "points": 3
+    }
+   ],
+   "key": "class_37",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 37: A draft of your final deck"
+  },
+  "class_38": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Captures hard questions and scores. Developing (2–3): Partial notes. Missing or weak (0–1): None.",
+     "label": "Feedback recorded",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Picks specific changes with owners. Developing (2): General intentions. Missing or weak (0–1): None.",
+     "label": "Changes chosen",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Says what worked and what did not, including timing. Developing (2): Brief. Missing or weak (0–1): Missing.",
+     "label": "Rehearsal reflection",
+     "points": 3
+    }
+   ],
+   "key": "class_38",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 38: Mock pitch feedback"
+  },
+  "class_41": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Answers the main points, including disagreement with reasons. Developing (2–3): Repeats comments. Missing or weak (0–1): Missing.",
+     "label": "Response to feedback",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Shows what changed and why. Developing (2): Lists versions only. Missing or weak (0–1): Not shown.",
+     "label": "Change across rounds",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Specific action with a success line. Developing (2): Vague. Missing or weak (0–1): None.",
+     "label": "Next test",
+     "points": 3
+    }
+   ],
+   "key": "class_41",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 41: Your response to the panel"
+  },
+  "class_42": {
+   "criteria": [
+    {
+     "detail": "Strong (4): Shows work from both founder and company phases. Developing (2–3): Uneven. Missing or weak (0–1): Little evidence.",
+     "label": "Evidence",
+     "points": 4
+    },
+    {
+     "detail": "Strong (3): Easy to follow with each item explained. Developing (2): Items without explanation. Missing or weak (0–1): Disorganized.",
+     "label": "Organization",
+     "points": 3
+    },
+    {
+     "detail": "Strong (3): Gives a specific moment and what changed in judgment. Developing (2): General. Missing or weak (0–1): Missing.",
+     "label": "Reflection",
+     "points": 3
+    }
+   ],
+   "key": "class_42",
+   "note": "Class hand-in, worth 10 points.",
+   "published": true,
+   "title": "Class 42: A draft of your portfolio and reflection"
+  },
+  "comp1_pitch": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): A connected argument from problem to solution, with claims supported and limits admitted. Developing (13–21): Argument has gaps or several unsupported claims. Missing or weak (0–12): No clear argument or evidence.",
+     "label": "Venture argument and evidence",
+     "points": 25
+    },
+    {
+     "detail": "Strong (22–25): Explains price, unit economics, break-even and both targets correctly, including what must be true. Developing (13–21): Shows numbers but explains them partly or with errors. Missing or weak (0–12): Money is missing or cannot be followed.",
+     "label": "Financial/growth explanation",
+     "points": 25
+    },
+    {
+     "detail": "Strong (13–15): Readable slides, one idea each, finishes within time. Developing (8–12): Crowded or uneven; somewhat over or under time. Missing or weak (0–7): Hard to follow or far off time.",
+     "label": "Clarity, visuals and timing",
+     "points": 15
+    },
+    {
+     "detail": "Strong (13–15): Answers the question asked with evidence and says what is untested. Developing (8–12): Answers partly or drifts. Missing or weak (0–7): Cannot answer or invents facts.",
+     "label": "Responsive Q&A",
+     "points": 15
+    }
+   ],
+   "key": "comp1_pitch",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Competition I pitch"
+  },
+  "comp2_pitch": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): Shows what was tested, what changed and how the company will deliver. Developing (13–21): Evidence or delivery plan is partial. Missing or weak (0–12): Little evidence or plan.",
+     "label": "Shared venture evidence and execution",
+     "points": 25
+    },
+    {
+     "detail": "Strong (17–20): Numbers are current, consistent and explained, with a downside. Developing (10–16): Some inconsistencies or thin explanation. Missing or weak (0–9): Missing or contradictory.",
+     "label": "Shared financial/growth case",
+     "points": 20
+    },
+    {
+     "detail": "Strong (9–10): Logical order, smooth handoffs, readable visuals, within time. Developing (5–8): Uneven order, visuals or timing. Missing or weak (0–4): Disorganized.",
+     "label": "Shared organization and visuals",
+     "points": 10
+    },
+    {
+     "detail": "Strong (13–15): Presents or answers with real command of the work, including beyond own part. Developing (8–12): Knows own part but struggles beyond it. Missing or weak (0–7): No meaningful contribution.",
+     "label": "Individual delivery/contribution and Q&A",
+     "points": 15
+    }
+   ],
+   "key": "comp2_pitch",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Competition II pitch"
+  },
+  "company_dossier": {
+   "criteria": [
+    {
+     "detail": "Strong (26–30): At least one real validation activity, recorded with limits, and changes since Competition I tied to evidence. Developing (15–25): Activity is weak or the link to changes is unclear. Missing or weak (0–14): No validation or comparable approved evidence.",
+     "label": "Customer validation/evidence and documented iteration",
+     "points": 30
+    },
+    {
+     "detail": "Strong (17–20): A prototype, workflow or feasibility test was used and feedback or results informed a decision. Developing (10–16): Artifact exists but was barely tested. Missing or weak (0–9): No artifact or test.",
+     "label": "Solution and prototype/feasibility",
+     "points": 20
+    },
+    {
+     "detail": "Strong (17–20): Channels, acquisition assumptions, repeat use and a sales forecast follow from each other. Developing (10–16): Channels listed with weak or missing numbers. Missing or weak (0–9): No sales plan.",
+     "label": "Sales and marketing",
+     "points": 20
+    },
+    {
+     "detail": "Strong (22–25): Workflow, capacity, suppliers, staffing and costs support both growth targets. Developing (13–21): Some pieces missing or capacity not checked against sales. Missing or weak (0–12): No credible way to deliver.",
+     "label": "Operations and staffing",
+     "points": 25
+    },
+    {
+     "detail": "Strong (34–40): Updated with new evidence; both targets, break-even, cash, base and downside cases; math checks out. Weak results honestly shown can earn full credit. Developing (20–33): Partly updated or some errors and unclear assumptions. Missing or weak (0–19): Not updated, or unusable.",
+     "label": "Revised financial/growth model",
+     "points": 40
+    },
+    {
+     "detail": "Strong (13–15): Biggest risks, rules, ethics, funding and cash needs with credible sources. Developing (8–12): General risks or thin sources. Missing or weak (0–7): Missing.",
+     "label": "Risks, funding and source quality",
+     "points": 15
+    }
+   ],
+   "key": "company_dossier",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Company dossier"
+  },
+  "competition": {
+   "criteria": [
+    {
+     "detail": "Specific need, customer, value proposition and evidence of demand.",
+     "label": "Customer value and market opportunity",
+     "points": 20
+    },
+    {
+     "detail": "Credible pricing, costs, margins, break-even, startup/cash needs and profit logic.",
+     "label": "Financial viability and economics",
+     "points": 25
+    },
+    {
+     "detail": "Operational process, resources, staffing, constraints, and realistic next steps.",
+     "label": "Feasibility and execution",
+     "points": 20
+    },
+    {
+     "detail": "Evidence-backed path to $50K annual profit and $1M annual revenue; capacity and sustainable economics.",
+     "label": "Scalability",
+     "points": 20
+    },
+    {
+     "detail": "Credible sources, assumptions, test results and risk mitigation appropriate to stage.",
+     "label": "Evidence and risk",
+     "points": 10
+    },
+    {
+     "detail": "Organized pitch and thoughtful, responsive answers.",
+     "label": "Communication",
+     "points": 5
+    }
+   ],
+   "key": "competition",
+   "note": "Used to decide which ventures advance. It is separate from your course grade.",
+   "published": true,
+   "title": "Competition selection rubric"
+  },
+  "contribution2": {
+   "criteria": [
+    {
+     "detail": "Strong (13–15): Specific tasks owned, each with proof. Developing (8–12): Some tasks or proof missing. Missing or weak (0–7): No record of own work.",
+     "label": "Documented work and ownership",
+     "points": 15
+    },
+    {
+     "detail": "Strong (9–10): Shows commitments met, and misses communicated and fixed. Developing (5–8): Follow-through partly shown. Missing or weak (0–4): Not shown.",
+     "label": "Collaborative follow-through",
+     "points": 10
+    },
+    {
+     "detail": "Strong (5): Explains a decision of their own and the reason. Developing (3–4): Decision named with little reason. Missing or weak (0–2): Missing.",
+     "label": "Individual explanation of decisions",
+     "points": 5
+    }
+   ],
+   "key": "contribution2",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Phase II contribution record"
+  },
+  "contribution3": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): Specific work owned with proof. Developing (13–21): Some work or proof missing. Missing or weak (0–12): No record.",
+     "label": "Evidence of individual work and ownership",
+     "points": 25
+    },
+    {
+     "detail": "Strong (13–15): Shows how work was coordinated, delivered and repaired when late. Developing (8–12): Partly shown. Missing or weak (0–7): Not shown.",
+     "label": "Collaboration and follow-through",
+     "points": 15
+    },
+    {
+     "detail": "Strong (9–10): Explains decisions and what feedback changed, or why it did not. Developing (5–8): Little reasoning. Missing or weak (0–4): Missing.",
+     "label": "Explanation of decisions and feedback response",
+     "points": 10
+    }
+   ],
+   "key": "contribution3",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Phase III contribution record"
+  },
+  "final_pitch": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): The panel can see who needs it, why, and what proves it. Developing (13–21): Value is clear but proof is thin. Missing or weak (0–12): Value or proof is unclear.",
+     "label": "Shared evidence and value proposition",
+     "points": 25
+    },
+    {
+     "detail": "Strong (22–25): Credible, consistent numbers with the key assumption and downside stated. Developing (13–21): Some gaps or unexplained numbers. Missing or weak (0–12): Missing or contradictory.",
+     "label": "Shared financial/growth case",
+     "points": 25
+    },
+    {
+     "detail": "Strong (17–20): Realistic steps, owners and responses to the biggest risks. Developing (10–16): General plan or risks. Missing or weak (0–9): Missing.",
+     "label": "Shared implementation and risk",
+     "points": 20
+    },
+    {
+     "detail": "Strong (9–10): Clear visuals, smooth handoffs, within 12 minutes. Developing (5–8): Uneven visuals, handoffs or timing. Missing or weak (0–4): Disorganized.",
+     "label": "Shared visual communication, timing and coordination",
+     "points": 10
+    },
+    {
+     "detail": "Strong (17–20): Delivers a real section and answers with evidence. Developing (10–16): Limited delivery or answers. Missing or weak (0–9): No meaningful part.",
+     "label": "Individual substantive delivery and Q&A",
+     "points": 20
+    }
+   ],
+   "key": "final_pitch",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Final pitch"
+  },
+  "final_proposal": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): Clear customer and demand evidence, reachable market and honest comparison. Developing (13–21): Partly supported. Missing or weak (0–12): Unclear or unsupported.",
+     "label": "Opportunity, market and competition",
+     "points": 25
+    },
+    {
+     "detail": "Strong (22–25): Refined offer with validation results, their limits, changes made and a proof of concept. Developing (13–21): Some testing or iteration, weakly connected. Missing or weak (0–12): No validation or demonstration.",
+     "label": "Product/validation and iteration",
+     "points": 25
+    },
+    {
+     "detail": "Strong (17–20): Price, sales process, acquisition and growth assumptions fit the market. Developing (10–16): Strategy is general. Missing or weak (0–9): Missing.",
+     "label": "Sales/growth strategy",
+     "points": 20
+    },
+    {
+     "detail": "Strong (22–25): Roadmap with people, resources, timing, owners, quality and capacity. Developing (13–21): Roadmap has gaps. Missing or weak (0–12): No workable plan.",
+     "label": "Operations/staffing and implementation",
+     "points": 25
+    },
+    {
+     "detail": "Strong (34–40): Startup and recurring costs, both targets, break-even, cash, payroll, base and downside, and a funding path that matches. Developing (20–33): Mostly complete with errors or weak assumptions. Missing or weak (0–19): Major pieces missing or unreliable.",
+     "label": "Financial modeling, funding and scaling",
+     "points": 40
+    },
+    {
+     "detail": "Strong (13–15): Specific risks and responses, rules, sources, unknowns and a clear ask or next step. Developing (8–12): General or incomplete. Missing or weak (0–7): Missing.",
+     "label": "Risks, ethics, sources and remaining unknowns",
+     "points": 15
+    }
+   ],
+   "key": "final_proposal",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Final company proposal"
+  },
+  "founder_plan": {
+   "criteria": [
+    {
+     "detail": "Strong (22–25): Names a specific customer, shows the problem with evidence, and states a value and difference that follow from it. Developing (13–21): Customer or problem is broad; evidence is thin or mostly opinion; value is generic. Missing or weak (0–12): No clear customer or problem, or only a description of the product.",
+     "label": "Opportunity/customer/value",
+     "points": 25
+    },
+    {
+     "detail": "Strong (17–20): Sizes a reachable market with sourced or labeled numbers and compares direct, indirect and do-nothing alternatives honestly. Developing (10–16): Market is large or vague; some numbers unsupported; comparison is partial or one-sided. Missing or weak (0–9): No usable market estimate or no alternatives.",
+     "label": "Market and competition",
+     "points": 20
+    },
+    {
+     "detail": "Strong (17–20): Price, delivery, customer acquisition and resources fit together, and the price is justified. Developing (10–16): Parts are listed but not connected; price is weakly justified. Missing or weak (0–9): No clear way to sell, deliver or price.",
+     "label": "Business model and pricing",
+     "points": 20
+    },
+    {
+     "detail": "Strong (22–25): Startup, variable and fixed costs are separated, math is correct, and the funding need and break-even can be reproduced. Developing (13–21): Some costs missing or mixed up; minor errors; assumptions unclear. Missing or weak (0–12): No break-even, or numbers cannot be followed.",
+     "label": "Startup costs, unit economics and break-even",
+     "points": 25
+    },
+    {
+     "detail": "Strong (34–40): Separate $50,000 profit and $1 million revenue forecasts with volume, capacity, staffing, margin and a downside case. A model may show a loss and earn full credit if explained. Developing (20–33): Both present but capacity, staffing or downside is weak, or the math has gaps. Missing or weak (0–19): One or both models missing, or revenue treated as profit.",
+     "label": "Both growth models and downside case",
+     "points": 40
+    },
+    {
+     "detail": "Strong (9–10): Names the biggest assumptions and constraints, gives next tests and cites credible sources. Developing (5–8): Risks are generic or sources incomplete. Missing or weak (0–4): No risks or sources, or unlabeled invented facts.",
+     "label": "Risks, sources and unknowns",
+     "points": 10
+    }
+   ],
+   "key": "founder_plan",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Individual venture plan"
+  },
+  "hiring": {
+   "criteria": [
+    {
+     "detail": "Strong (17–20): Accurate, concise and specific; skills or role needs are tied to real work; no private contact details. Developing (10–16): Generic or incomplete in places. Missing or weak (0–9): Missing or unusable.",
+     "label": "Professional materials (resume or job posting/staffing plan)",
+     "points": 20
+    },
+    {
+     "detail": "Strong (9–10): Candidates bring two work examples and questions; founders bring consistent questions and criteria. Developing (5–8): Some preparation, but incomplete. Missing or weak (0–4): No visible preparation.",
+     "label": "Interview preparation",
+     "points": 10
+    },
+    {
+     "detail": "Strong (13–15): Listens, answers with examples, and judges others on recorded evidence. Developing (8–12): Some specific answers or notes; some impressions only. Missing or weak (0–7): Little participation or no evidence used. Getting an offer never affects this score.",
+     "label": "Interview communication and evidence-based evaluation",
+     "points": 15
+    },
+    {
+     "detail": "Strong (5): Names a strength, a gap and a concrete commitment. Developing (3–4): General reflection. Missing or weak (0–2): Missing.",
+     "label": "Role-fit reflection and commitments",
+     "points": 5
+    }
+   ],
+   "key": "hiring",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Each hiring event"
+  },
+  "portfolio": {
+   "criteria": [
+    {
+     "detail": "Strong (17–20): Shows the first concept, evidence and what Competition I taught. Developing (10–16): Mostly summary. Missing or weak (0–9): Missing.",
+     "label": "Founder-stage evidence and learning",
+     "points": 20
+    },
+    {
+     "detail": "Strong (26–30): Hiring materials, roles and contributions with proof, plus a feedback-driven revision. Developing (15–25): Some items or proof missing. Missing or weak (0–14): Little evidence.",
+     "label": "Professional growth and documented contributions",
+     "points": 30
+    },
+    {
+     "detail": "Strong (26–30): Explains why the business changed, with a financial tradeoff, a risk and an open question. Developing (15–25): Describes changes without much analysis. Missing or weak (0–14): No analysis.",
+     "label": "Analysis of venture evolution and tradeoffs",
+     "points": 30
+    },
+    {
+     "detail": "Strong (17–20): Ties traits to real moments and names an evidence-based next step. Developing (10–16): General reflection or vague next step. Missing or weak (0–9): Missing.",
+     "label": "Mindset reflection and actionable next step",
+     "points": 20
+    }
+   ],
+   "key": "portfolio",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Individual final portfolio"
+  },
+  "prelim_pitch": {
+   "criteria": [
+    {
+     "detail": "Strong (9–10): Customer, problem, solution and key number are clear within time and backed by evidence. Developing (5–8): Main idea comes through but evidence or structure is weak. Missing or weak (0–4): The idea is hard to follow or has no support.",
+     "label": "Clear initial pitch and evidence",
+     "points": 10
+    },
+    {
+     "detail": "Strong (9–10): Records specific feedback and weighs what matters most. Developing (5–8): Records some feedback with little weighing. Missing or weak (0–4): No record, or only praise listed.",
+     "label": "Active use of feedback",
+     "points": 10
+    },
+    {
+     "detail": "Strong (9–10): Each decision names what changed or why not, with a reason or evidence. Developing (5–8): Changes are vague or reasons thin. Missing or weak (0–4): No decisions recorded.",
+     "label": "Specific revisions or justified decisions not to revise",
+     "points": 10
+    }
+   ],
+   "key": "prelim_pitch",
+   "note": "Grades are recorded in Canvas.",
+   "published": true,
+   "title": "Preliminary pitch and revisions"
+  }
+ },
+ "stages": {
+  "founders": {
+   "end_date": "2027-02-11",
+   "key": "founders",
+   "position": 0,
+   "question": "Could this startup serve customers profitably and grow beyond its founder?",
+   "start_date": "2027-01-06",
+   "title": "Individual founders"
+  },
+  "hiring1": {
+   "end_date": "2027-02-22",
+   "key": "hiring1",
+   "position": 1,
+   "question": "From founder to company.",
+   "start_date": "2027-02-18",
+   "title": "Hiring I"
+  },
+  "companies": {
+   "end_date": "2027-03-25",
+   "key": "companies",
+   "position": 2,
+   "question": "Can the company deliver its value consistently with people, processes and a defensible path to growth?",
+   "start_date": "2027-02-24",
+   "title": "Startup companies"
+  },
+  "hiring2": {
+   "end_date": "2027-04-07",
+   "key": "hiring2",
+   "position": 3,
+   "question": "Company restructuring.",
+   "start_date": "2027-04-05",
+   "title": "Hiring II"
+  },
+  "finalists": {
+   "end_date": "2027-05-12",
+   "key": "finalists",
+   "position": 4,
+   "question": "Can the team persuade experienced professionals that this opportunity merits serious attention?",
+   "start_date": "2027-04-09",
+   "title": "Finalist companies"
+  },
+  "closure": {
+   "end_date": "2027-05-20",
+   "key": "closure",
+   "position": 5,
+   "question": "Feedback and individual portfolio.",
+   "start_date": "2027-05-14",
+   "title": "Closure"
+  }
+ },
+ "class_sessions": {
+  "1": {
+   "checkpoint": "A one-page concept and why you chose it",
+   "date": "2027-01-06",
+   "focus": "Kick off the accelerator. Meet the three growth benchmarks and how competitions and hiring work, then brainstorm, compare and choose your venture.",
+   "kind": "class",
+   "number": 1,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "2": {
+   "checkpoint": "Your customer and problem statement",
+   "date": "2027-01-08",
+   "focus": "Tell a problem apart from a solution. Name your target customer, show the problem is real, write your value proposition and list what you are assuming.",
+   "kind": "class",
+   "number": 2,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "3": {
+   "checkpoint": "Market notes and your research plan",
+   "date": "2027-01-12",
+   "focus": "Size the market you can actually reach. Research customers, what they would pay, trends and demand, and plan how to talk to them ethically.",
+   "kind": "class",
+   "number": 3,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "4": {
+   "checkpoint": "A competitor matrix and your business model",
+   "date": "2027-01-14",
+   "focus": "Compare direct and indirect alternatives to your idea. Map what makes you different, your business model, your channels and your customer's journey.",
+   "kind": "class",
+   "number": 4,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "5": {
+   "checkpoint": "Your startup budget and break-even",
+   "date": "2027-01-19",
+   "focus": "Estimate your startup money, fixed and variable costs, unit economics, price and break-even. Build the first version of your model.",
+   "kind": "class",
+   "number": 5,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "6": {
+   "checkpoint": "Your founder-stage projection",
+   "date": "2027-01-21",
+   "focus": "Work backwards from $50K in annual profit: how much would you need to sell? Test your workload, cash needs and pay.",
+   "kind": "class",
+   "number": 6,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "7": {
+   "checkpoint": "Your growth-stage projection",
+   "date": "2027-01-25",
+   "focus": "Model $1M in annual sales as price times volume. Work out staff, capacity, marketing costs and profit, then test a bad year.",
+   "kind": "class",
+   "number": 7,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "8": {
+   "checkpoint": "Your draft pitch and the feedback",
+   "date": "2027-01-27",
+   "focus": "Preliminary pitches, first group. Give classmates feedback backed by evidence. If you are not pitching today, test your own assumptions.",
+   "kind": "pitch",
+   "number": 8,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "9": {
+   "checkpoint": "Your draft pitch and revision priorities",
+   "date": "2027-02-01",
+   "focus": "Preliminary pitches, second group. Compare the feedback you got and pick the changes that will matter most.",
+   "kind": "pitch",
+   "number": 9,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "10": {
+   "checkpoint": "A revised financial model and claim",
+   "date": "2027-02-03",
+   "focus": "Flexible revision time (late opening). Meet one on one, fix weak spots in your evidence and model, and improve your visuals.",
+   "kind": "class",
+   "number": 10,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "11": {
+   "checkpoint": "Your individual plan and pitch deck are due",
+   "date": "2027-02-05",
+   "focus": "Pitch clinic and final checks. Practice short Q&A, rehearse your timing and hand in your business plan and deck.",
+   "kind": "class",
+   "number": 11,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "12": {
+   "checkpoint": "Your pitch to the judges",
+   "date": "2027-02-09",
+   "focus": "Competition I, first group. Judges look at your business evidence, growth potential and pitch. Everyone attends and writes constructive feedback.",
+   "kind": "pitch",
+   "number": 12,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "13": {
+   "checkpoint": "Results and founder feedback",
+   "date": "2027-02-11",
+   "focus": "Competition I, second group. Once everyone has been judged, find out which ideas advance and what the hiring phase looks like.",
+   "kind": "pitch",
+   "number": 13,
+   "prep": null,
+   "stage_key": "founders"
+  },
+  "14": {
+   "checkpoint": "Your resume or job description, and interview prep",
+   "date": "2027-02-18",
+   "focus": "Careers workshop. Candidates: build a one-page resume, name your strengths and look at the companies. Founders: define the work you need and write a job description and interview questions. Everyone prepares to interview.",
+   "kind": "hiring",
+   "number": 14,
+   "prep": null,
+   "stage_key": "hiring1"
+  },
+  "15": {
+   "checkpoint": "Your team assignment",
+   "date": "2027-02-22",
+   "focus": "Hiring event. Meet the companies, interview, share your preferences, confirm your place and agree how your team will work.",
+   "kind": "hiring",
+   "number": 15,
+   "prep": null,
+   "stage_key": "hiring1"
+  },
+  "16": {
+   "checkpoint": "Your team charter and revision priorities",
+   "date": "2027-02-24",
+   "focus": "Company kickoff. Share your earlier evidence and feedback, divide up responsibilities, weigh competing assumptions and agree how you will work and by when.",
+   "kind": "class",
+   "number": 16,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "17": {
+   "checkpoint": "Your validation plan and data collection",
+   "date": "2027-02-26",
+   "focus": "Customer discovery. Pick your riskiest assumption, design an interview, survey, observation or experiment to test it, and decide what success looks like.",
+   "kind": "class",
+   "number": 17,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "18": {
+   "checkpoint": "Your test piece and notes on what changed",
+   "date": "2027-03-02",
+   "focus": "Build the smallest useful prototype, mockup, demo or service walkthrough. Use the feedback to change an important decision.",
+   "kind": "class",
+   "number": 18,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "19": {
+   "checkpoint": "Your sales and marketing model",
+   "date": "2027-03-04",
+   "focus": "Map how customers will find you: who you can reach, which channel to test, how many buy and come back, what it costs and your sales targets.",
+   "kind": "class",
+   "number": 19,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "20": {
+   "checkpoint": "Your operations and capacity map",
+   "date": "2027-03-08",
+   "focus": "Map how you will deliver: operations, suppliers, bottlenecks and capacity. Check your sales forecast against what you can really produce.",
+   "kind": "class",
+   "number": 20,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "21": {
+   "checkpoint": "Your staffing and cost plan",
+   "date": "2027-03-10",
+   "focus": "Plan your staffing: who does what, schedules, the full cost of payroll and capacity. Decide when to hire and what the founder hands off.",
+   "kind": "class",
+   "number": 21,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "22": {
+   "checkpoint": "Your risk and funding memo",
+   "date": "2027-03-15",
+   "focus": "Look into funding, cash needs, business structure, liability, ethics and the rules for your industry.",
+   "kind": "class",
+   "number": 22,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "23": {
+   "checkpoint": "Your revised financial workbook",
+   "date": "2027-03-17",
+   "focus": "Update your projections with new evidence. Compare the $50K and $1M cases, including a bad year, and check your assumptions and math.",
+   "kind": "class",
+   "number": 23,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "24": {
+   "checkpoint": "Your team dossier and deck are due",
+   "date": "2027-03-19",
+   "focus": "Pull your company dossier together, challenge each other, rehearse and prepare for Q&A. Hand in your plan and competition deck.",
+   "kind": "class",
+   "number": 24,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "25": {
+   "checkpoint": "Your pitch to the judges",
+   "date": "2027-03-23",
+   "focus": "Competition II, first group. Present your evidence, revised business model, financial growth and how you will deliver.",
+   "kind": "pitch",
+   "number": 25,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "26": {
+   "checkpoint": "Finalists and feedback",
+   "date": "2027-03-25",
+   "focus": "Competition II, second group. After all judging, find out who the finalists are and reflect on what you will carry forward.",
+   "kind": "pitch",
+   "number": 26,
+   "prep": null,
+   "stage_key": "companies"
+  },
+  "27": {
+   "checkpoint": "Your updated resume, or staffing plan and job posting",
+   "date": "2027-04-05",
+   "focus": "Get ready to hire again. Finalist companies: review your gaps, staff and goals. Candidates: add your real project work to your resume. Everyone prepares interviews backed by evidence.",
+   "kind": "hiring",
+   "number": 27,
+   "prep": null,
+   "stage_key": "hiring2"
+  },
+  "28": {
+   "checkpoint": "Your final team chart and role commitments",
+   "date": "2027-04-07",
+   "focus": "Hiring Event II. Explore openings, interview, share private preferences and settle into your teacher-approved team.",
+   "kind": "hiring",
+   "number": 28,
+   "prep": null,
+   "stage_key": "hiring2"
+  },
+  "29": {
+   "checkpoint": "Your team charter and who owns what",
+   "date": "2027-04-09",
+   "focus": "Reset your company plan. Welcome new teammates, act on the judges' feedback, set goals and milestones and divide the work.",
+   "kind": "class",
+   "number": 29,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "30": {
+   "checkpoint": "Your refined business model",
+   "date": "2027-04-13",
+   "focus": "Revisit your product, value proposition, business model and edge. Fix anything that does not match between your plan and your model.",
+   "kind": "class",
+   "number": 30,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "31": {
+   "checkpoint": "Your validation and test evidence",
+   "date": "2027-04-15",
+   "focus": "Strengthen your proof. Do more market validation, improve your prototype or service test, and record both the results and their limits.",
+   "kind": "class",
+   "number": 31,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "32": {
+   "checkpoint": "An action plan with an owner for each step",
+   "date": "2027-04-19",
+   "focus": "Build your roadmap: resources, process, hires, how you win customers, timing, dependencies and launch milestones.",
+   "kind": "class",
+   "number": 32,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "33": {
+   "checkpoint": "Your financial workbook audit",
+   "date": "2027-04-21",
+   "focus": "Audit your numbers: revenue, expenses, unit economics, break-even, capacity and base and bad-year cases. Update your cash needs.",
+   "kind": "class",
+   "number": 33,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "34": {
+   "checkpoint": "Your funding and use-of-funds plan",
+   "date": "2027-04-23",
+   "focus": "Compare ways to fund your company, what you need, how you would use it and your milestones. Decide on a specific, reasonable ask or next step.",
+   "kind": "class",
+   "number": 34,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "35": {
+   "checkpoint": "Your risk register and backup plan",
+   "date": "2027-04-27",
+   "focus": "Stress-test your company: bottlenecks, competitors, ethics, legal requirements and money risks. Plan how to handle each.",
+   "kind": "class",
+   "number": 35,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "36": {
+   "checkpoint": "A draft of your business plan",
+   "date": "2027-04-29",
+   "focus": "Assemble your final business plan. Cross-check forecasts, market proof, growth assumptions and sources.",
+   "kind": "class",
+   "number": 36,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "37": {
+   "checkpoint": "A draft of your final deck",
+   "date": "2027-05-04",
+   "focus": "Build your pitch deck: problem, evidence, solution, economics, growth, team, risk and a clear next step.",
+   "kind": "class",
+   "number": 37,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "38": {
+   "checkpoint": "Mock pitch feedback",
+   "date": "2027-05-06",
+   "focus": "Mock industry panel. Rehearse on the clock, take hard questions, get scored on the final rubric and decide what to change.",
+   "kind": "class",
+   "number": 38,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "39": {
+   "checkpoint": "Your final dossier and deck are due",
+   "date": "2027-05-10",
+   "focus": "Polish your materials, check your financials and story, and rehearse handoffs and Q&A. Hand in your final plan and deck.",
+   "kind": "class",
+   "number": 39,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "40": {
+   "checkpoint": "Your final pitch and panel feedback",
+   "date": "2027-05-12",
+   "focus": "Final pitch competition. Present to industry professionals, answer their questions and hear their feedback.",
+   "kind": "pitch",
+   "number": 40,
+   "prep": null,
+   "stage_key": "finalists"
+  },
+  "41": {
+   "checkpoint": "Your response to the panel",
+   "date": "2027-05-14",
+   "focus": "Go over the panel's feedback, compare what changed across rounds and choose your next test or action. Backup event date if needed.",
+   "kind": "class",
+   "number": 41,
+   "prep": null,
+   "stage_key": "closure"
+  },
+  "42": {
+   "checkpoint": "A draft of your portfolio and reflection",
+   "date": "2027-05-18",
+   "focus": "Portfolio workshop. Organize the evidence from your work as a founder and in your company.",
+   "kind": "class",
+   "number": 42,
+   "prep": null,
+   "stage_key": "closure"
+  },
+  "43": {
+   "checkpoint": "Your final portfolio is due",
+   "date": "2027-05-20",
+   "focus": "Hand in your final portfolio and reflect on your judgment as an entrepreneur, your leadership and your career skills. We celebrate how far everyone has come.",
+   "kind": "class",
+   "number": 43,
+   "prep": null,
+   "stage_key": "closure"
+  }
+ },
+ "resources": {
+  "how_class_works": {
+   "body": "A typical 75-minute block: 5 min opening decision or case, 15 min mini-lesson, 45 min venture work and check-ins, 10 min submit evidence and plan next steps.\n\n**Every weekly check-in needs:** one artifact or update, your strongest piece of evidence, one unresolved assumption and your next action.\n\nLabel hypothetical findings. Never invent interviews, demand or citations. Interviews, prototypes and off-campus work follow school approvals and privacy practices. AI is an aid when authorized: verify facts and math, edit the output and defend your own decisions.",
+   "key": "how_class_works"
+  },
+  "benchmarks": {
+   "body": "| Stage | Target | Explain |\n|---|---|---|\n| 1. Viable startup | First paying customers; break-even | Problem, willingness to pay, delivery cost, startup funding, first-year assumptions |\n| 2. Sustainable founder business | $50,000 annual operating profit | Revenue, volume, costs, owner pay assumptions, cash needs, founder workload |\n| 3. Scalable company | $1 million annual revenue | Customer volume, staffing cost and capacity, processes, marketing, capital, margin, risk |\n\nThese are modeled targets, not sales quotas. Operating profit is revenue less operating costs before income tax; say whether your own pay is included. $1 million is revenue, not profit.",
+   "key": "benchmarks"
+  },
+  "financial_example": {
+   "body": "Service business, $100 average order, $30 non-payroll variable cost per order. No founder salary included.\n\n| Annual model | Founder stage | Growth stage |\n|---|---|---|\n| Orders | 1,000 | 10,000 |\n| Revenue | $100,000 | $1,000,000 |\n| Variable costs | $30,000 | $300,000 |\n| Payroll and benefits | $0 | $350,000 |\n| Other fixed costs | $20,000 | $150,000 |\n| Operating profit before tax | $50,000 | $200,000 |\n| Operating margin | 50% | 20% |\n\nFounder-stage break-even: $20,000 / ($100 - $30) = 286 orders. At scale, 10,000 orders over 250 days is 40 a day; a one-hour service needs at least 40 billable hours daily. Check cost and capacity together. Separate startup purchases from recurring costs, use base and downside cases, and show the source of each estimate.",
+   "key": "financial_example"
+  },
+  "judge_prompts": {
+   "body": "- What evidence shows customers would pay, not just like the idea?\n- Which assumption drives profit most? What if it is worse than expected?\n- What annual volume gets you to $50,000 profit and $1 million revenue?\n- What must change operationally when the founder can no longer do all the work?\n- What are the biggest risks or regulations, and how will you manage them?\n- What would you do with the next increment of time, resources or funding?",
+   "key": "judge_prompts"
+  },
+  "prelim_guide": {
+   "body": "Jan 27 and Feb 1. Four minutes to pitch, two minutes of feedback, one minute to switch. Feedback prompts: What is compelling? What is unsupported? What financial or scaling assumption should be tested?",
+   "key": "prelim_guide"
+  },
+  "competition_guide": {
+   "body": "**Competition I (Feb 9 and 11):** 6 min pitch, 2 min Q&A. Judged on viability, growth potential and evidence, not popularity.\n\n**Competition II (Mar 23 and 25):** 10 min pitch, 6 min Q&A. Stronger evidence expected. About half the companies advance.\n\n**Final (May 12, backup May 14):** 12 min pitch, 6 min Q&A, industry panel.\n\nResults are released only after everyone has presented. Scores and feedback are private. Competition placement has no grade weight.",
+   "key": "competition_guide"
+  },
+  "hiring_guide": {
+   "body": "5 min opening, 8 min company recruitment pitches, 30 min interview rotations, 10 min private preference rankings, 12 min offers and matching, 10 min team agreement and reflection.\n\nCandidates rank at least two roles where available. Founders note the strongest evidence against their job criteria. Your teacher reviews matches for skills, fairness and team size. Everyone gets a meaningful role. No real employment or pay is promised. An offer is not a measure of academic performance.",
+   "key": "hiring_guide"
+  },
+  "final_agenda": {
+   "body": "| Time | Activity |\n|---|---|\n| 9:50-9:55 | Welcome and introductions |\n| 9:55-10:15 | Company 1: 12 min pitch, 6 min Q&A, 2 min switch |\n| 10:15-10:35 | Company 2 |\n| 10:35-10:55 | Company 3 |\n| 10:55-11:05 | Scoring, panel comments, recognition |",
+   "key": "final_agenda"
+  },
+  "guide_choosing_idea": {
+   "body": "You do not need a brilliant idea. You need one you can learn about quickly.\n\n**Steps**\n1. List three ideas, each as \"I help *who* do *what*.\"\n2. Score each from 1 to 5 on the questions below.\n3. Pick the highest, then write one paragraph on why.\n\n| Question | What a 5 looks like |\n|---|---|\n| Can I reach the customer? | I could talk to five of them in two weeks |\n| Is the problem real? | They already spend time or money on it |\n| Can I test it cheaply? | A mockup or walk-through would get a real reaction |\n| Do I care enough? | I want to work on it until May |\n| Could it grow? | Other people could deliver it without me |\n\n**Example:** \"I help families get bikes repaired without hauling them to a shop.\" Easy to reach and test. Growth is a question, because each visit takes a mechanic's time.\n\n**Common mistakes**\n- Picking an app because it sounds like a startup\n- Choosing a customer who is \"everyone\"\n- Falling for the solution before checking the problem\n\n**Check yourself**\n- [ ] I can name one specific customer\n- [ ] I can say why I chose this over the other two\n- [ ] I know the biggest thing I do not know yet",
+   "key": "guide_choosing_idea"
+  },
+  "guide_problem_customer": {
+   "body": "A **problem** is something that goes wrong for someone. A **solution** is what you offer. Write the problem without mentioning your product.\n\n**Three sentences**\n1. **Customer:** *who*, in *what situation*\n2. **Problem:** what goes wrong and what it costs them\n3. **Value:** \"We help them *get this result* by *doing this*, unlike *what they do now*.\"\n\n**Example**\n- Customer: parents in households with two or more bikes and a small car\n- Problem: a broken bike sits for weeks because getting it to a shop is a hassle\n- Value: we tune bikes in your driveway, so they are ridable the same day, with no hauling\n\n**Proof that a problem is real,** strongest first: they paid to solve it; they built a workaround; they describe a recent time it happened; they say it is annoying; you assume it.\n\n**List your assumptions.** Write every sentence that starts \"I think customers...\" and star the one that would sink the business if wrong.\n\n**Common mistakes**\n- \"The problem is there is no app for this.\" That is your solution.\n- Counting likes and compliments as demand\n\n**Check yourself**\n- [ ] A stranger could picture my customer\n- [ ] My problem sentence does not mention my product\n- [ ] My riskiest assumption is starred",
+   "key": "guide_problem_customer"
+  },
+  "guide_market_size": {
+   "body": "\"If we get just 1% of a billion-dollar market\" convinces nobody. Build up from people you can actually serve.\n\n**Steps**\n1. Start with a count of people or households in your service area. Cite the source (for U.S. places, data.census.gov).\n2. Keep only those with the problem. State the percentage and where it came from.\n3. Keep only those likely to pay this year.\n4. Compare the result with the sales your plan needs.\n\n**Example (made-up numbers)**\n\n| Step | Count |\n|---|---|\n| Households within a 20-minute drive | 40,000 |\n| Own a bike they ride (40%) | 16,000 |\n| Would pay for a tune-up this year (25%) | 4,000 |\n\nA plan needing 1,050 tune-ups a year needs about 1 in 4 of those households. That is a big share, so it must be tested.\n\n**Common mistakes**\n- Using a national number for a local business\n- Percentages with no source and no \"this is a guess\"\n- Never comparing market size with your sales target\n\n**Check yourself**\n- [ ] Every number is sourced or labeled as an estimate\n- [ ] I know what share of the market my plan needs",
+   "key": "guide_market_size"
+  },
+  "guide_interviews": {
+   "body": "Your goal is to learn what people do, not to hear that your idea is great.\n\n**Before you start**\n- Get your teacher's approval for any contact outside class.\n- Say who you are and why you are asking. Participation is voluntary.\n- Record no more than you need. No names in your plan without permission.\n\n**Ask about the past**\n| Instead of | Ask |\n|---|---|\n| Would you use this? | Tell me about the last time this happened. |\n| Is this a good price? | What did you pay last time you fixed it? |\n| Do you like my idea? | What have you already tried? |\n\nThen stay quiet and let them finish. Ask \"Why?\" and \"What happened next?\"\n\n**Right after,** write down what they did, what they said (in their words), and what surprised you.\n\n**Read the results**\n- A recent story or money spent is strong evidence.\n- \"Sounds cool\" is not evidence.\n- \"No\" answers belong in your plan too.\n\n**Never invent an interview or a quote.** If you could not talk to anyone yet, write \"Not tested\" and say how you will test it.\n\n**Check yourself**\n- [ ] My questions do not pitch the product\n- [ ] I recorded answers that disagree with me",
+   "key": "guide_interviews"
+  },
+  "guide_competitors_model": {
+   "body": "Your competition is whatever the customer does now, including nothing.\n\n**Three kinds**\n- **Direct:** sells the same thing\n- **Indirect:** solves the problem another way\n- **Doing nothing:** lives with it\n\n| | Bike shop | Fix it yourself | Leave it in the garage | Mobile tune-up |\n|---|---|---|---|---|\n| Cost | $85 | parts and tools | $0 | $75 |\n| Effort | haul it twice | learn how | none | book once |\n| Wait | days | your weekend | forever | same day |\n\n(Made-up prices.)\n\n**Say what you give up.** You will not be best at everything. The mobile mechanic cannot do big repairs in a driveway.\n\n**Business model on five lines**\n1. Who pays\n2. What they get\n3. Price\n4. How they find you\n5. What you need to deliver it\n\n**Customer journey:** notice the problem, look for help, book, receive, pay, return. Mark where people are most likely to drop out.\n\n**Common mistakes**\n- \"We have no competitors\"\n- A comparison where you win every row\n\n**Check yourself**\n- [ ] I included doing nothing\n- [ ] I can say when a customer should pick someone else",
+   "key": "guide_competitors_model"
+  },
+  "guide_break_even": {
+   "body": "**Sort every cost**\n- **Startup:** bought once to open (tools, first supplies)\n- **Variable:** happens with each sale (materials, payment fees, travel)\n- **Fixed:** happens even with zero sales (insurance, software)\n\n**Two formulas**\n- Contribution per sale = price − variable cost per sale\n- Break-even sales = fixed costs ÷ contribution per sale (round up)\n\n**Example (made-up numbers):** price $75; variable cost $9 parts + $2.50 payment fee + $3.50 fuel = $15.\n\n- Contribution: $75 − $15 = **$60**\n- Fixed costs: $100 a month\n- Break-even: $100 ÷ $60 = 1.7, so **2 tune-ups a month**\n- Earning back $900 of startup costs: $900 ÷ $60 = **15 tune-ups**\n\nBreaking even does not pay you anything. It only means you stopped losing money.\n\n**Setting a price:** it must beat your variable cost by enough to cover fixed costs and your time, and customers must accept it compared with what they do now.\n\n**Common mistakes**\n- Forgetting fees, failed work and travel time\n- Counting a tool purchase as both a startup cost and a yearly cost\n- Saying \"my time is free\"\n\n**Check yourself**\n- [ ] Every cost is startup, variable or fixed\n- [ ] I can explain why the price is believable",
+   "key": "guide_break_even"
+  },
+  "guide_profit_revenue": {
+   "body": "These are targets to model, not quotas. **Revenue** is what customers pay. **Profit** is what is left after costs. **Cash** is what is in the bank today.\n\n**Founder stage: work backward from profit**\n\nSales needed = (profit target + yearly fixed costs) ÷ contribution per sale\n\nWith $13,000 fixed costs and $60 contribution: ($50,000 + $13,000) ÷ $60 = **1,050 sales a year**.\n\nNow test it. At 1.5 hours per job including travel, that is 1,575 hours before any scheduling or bookkeeping. Is that possible in your busiest month?\n\nSay whether your own pay is inside the $50,000.\n\n**Growth stage: work forward from revenue**\n\nSales needed = $1,000,000 ÷ average sale\n\nThen add what it takes to deliver them:\n1. How many can one worker complete in a year?\n2. How many workers is that? Round up.\n3. What do they cost, including taxes and benefits?\n4. What managers, space, vehicles, marketing and insurance come with them?\n\n$1 million in revenue can still lose money. If yours does, show it and say what would have to change.\n\n**Downside case:** change your riskiest number (often sales, 30% lower) and recalculate profit.\n\n**Check yourself**\n- [ ] Founder and growth forecasts are separate\n- [ ] Workers can physically deliver the volume\n- [ ] I have a downside case",
+   "key": "guide_profit_revenue"
+  },
+  "guide_pitching": {
+   "body": "A pitch is an argument: there is a real problem, you can solve it, the money works, and here is what you still need to learn.\n\n**Slide order**\n1. Customer and problem\n2. Evidence\n3. Solution\n4. Why you, instead of what they do now\n5. Price and unit economics\n6. Both growth targets\n7. Biggest risk and next test\n\n| Round | Pitch | Questions |\n|---|---|---|\n| Preliminary | 4 min | 2 min feedback |\n| Competition I | 6 min | 2 min |\n\n**Slides:** one idea each, large type, the number that matters in the biggest text. If you read the slide aloud, cut words.\n\n**Practice:** time yourself out loud at least three times.\n\n**Q&A**\n1. Listen to the whole question.\n2. Answer it in one sentence.\n3. Give one number or piece of evidence.\n4. Stop.\n\nIf you do not know, say \"I have not tested that. I would find out by...\"\n\n**Common mistakes**\n- Three minutes on the product and ten seconds on money\n- Hiding the weakest number\n\n**Check yourself**\n- [ ] I finish on time\n- [ ] Every number on a slide matches my model",
+   "key": "guide_pitching"
+  },
+  "guide_feedback": {
+   "body": "**Giving it.** Answer three prompts:\n- What is compelling?\n- What is unsupported?\n- Which number or assumption should be tested?\n\n| Weak | Useful |\n|---|---|\n| Great job! | The repeat-customer idea is strong because you showed why people come back. |\n| The money seems off. | You need 1,050 jobs a year. How many can one person do in July? |\n| I would not buy it. | What have you seen that says people will pay $75? |\n\nComment on the business, not the person.\n\n**Using it.** You do not have to follow every suggestion. You do have to decide.\n\n| Feedback | Decision | What changed | Why |\n|---|---|---|---|\n| | Change / keep / test first | | |\n\nDo the changes that affect whether the business works before the ones that affect how slides look.\n\n**Common mistakes**\n- Listing compliments as your revision record\n- Changing everything the last person said\n\n**Check yourself**\n- [ ] Each item has a decision and a reason\n- [ ] At least one decision points to a number or evidence",
+   "key": "guide_feedback"
+  },
+  "guide_evidence_sources": {
+   "body": "Label every important claim.\n\n| Label | Meaning | Example |\n|---|---|---|\n| Evidence | You observed it or can cite it | \"A local shop lists tune-ups at $85\" |\n| Assumption | You believe it, untested | \"Families will pay $75 at home\" |\n| Calculation | It follows from other numbers | \"Break-even is 2 jobs a month\" |\n\n**Rate your evidence:** people paying beats preorders, preorders beat stories about past behavior, stories beat opinions, opinions beat your own guess.\n\n**Cite sources** with who published it, the title, the date you read it and the link. Open every link yourself.\n\n**Using AI (when your teacher allows it):** check each fact at its original source, redo the math and be ready to defend every line. AI can produce sources that do not exist.\n\n**Check yourself**\n- [ ] No number appears without a source, a calculation or an \"assumption\" label\n- [ ] My riskiest assumption has a next test with a success line set in advance",
+   "key": "guide_evidence_sources"
+  },
+  "guide_resume_stories": {
+   "body": "Founders are not hiring adjectives. \"Hard-working\" says nothing. What you did says a lot.\n\n**Resume, one page**\n- A line on the kind of role you want\n- 3 to 5 skills, each tied to something you did\n- Projects, work, activities and responsibilities\n- No phone number, address or personal email\n\n**Bullet formula:** action + what + result. \"Interviewed 12 parents and changed our price slide\" beats \"Did research.\"\n\n**Two work stories**\n| Part | Say |\n|---|---|\n| Situation | What was going on, in two sentences |\n| Action | What *you* did, using \"I\" |\n| Result | What changed, and what you learned |\n\nA failed project makes a good story if you can say what you changed.\n\n**Common mistakes**\n- Listing skills you cannot show\n- Saying \"we\" for the whole story\n- Inflating results\n\n**Check yourself**\n- [ ] Every skill has proof\n- [ ] I can tell each story in under 90 seconds\n- [ ] Everything on the page is true",
+   "key": "guide_resume_stories"
+  },
+  "guide_hiring_interviews": {
+   "body": "**Founders: describe the work first**\n- What the company does and where it stands\n- The three jobs this person will own\n- Essential skills (keep it to what the work needs)\n- What the first two weeks look like\n\n**Write the scorecard before you meet anyone.** Ask every candidate the same questions.\n\n| Question | A strong answer includes |\n|---|---|\n| Tell me about something you finished. | A specific task and their own part |\n| Our biggest risk is this. What would you do first? | A first step and a way to check it |\n| When did you disagree with a teammate? | What they did, not who was wrong |\n\nNote what you heard, then score. \"Seemed cool\" is not evidence.\n\n**Candidates:** read the company profile, prepare two questions about the work, and rank at least two roles.\n\n**Fairness:** ask only about the work. Keep rankings and notes private. An offer is not a grade.\n\n**Check yourself**\n- [ ] My questions match the job\n- [ ] I recorded evidence for each score",
+   "key": "guide_hiring_interviews"
+  },
+  "guide_team_charter": {
+   "body": "**Charter: agree before there is a problem**\n- Goal and the date you will check it\n- Who owns which area\n- How you decide when you disagree\n- When and where you communicate\n- What happens if someone misses a task\n\n**A task is real** when it has one owner, a due date and a result you can see. \"Work on marketing\" is not a task. \"Draft the flyer by Tuesday\" is.\n\n**Contribution log: update it weekly**\n| Date | What I did | Proof | Decision I made and why |\n|---|---|---|---|\n\nProof is a file, a link, a photo or notes. A log rebuilt from memory the night before is weak.\n\n**When the team is stuck:** say what you see, ask what is in the way, agree on a next step with a date. Ask your teacher if it repeats.\n\n**Everyone should be able to explain the whole company**, not only their own part.\n\n**Check yourself**\n- [ ] Every task this week has one name\n- [ ] My log has proof",
+   "key": "guide_team_charter"
+  },
+  "guide_validation": {
+   "body": "Test the assumption that would sink you if wrong, as cheaply as you can.\n\n**Write the test before you run it**\n| | Example |\n|---|---|\n| Assumption | Families will book at $75 |\n| Test | Hand out 40 flyers with a booking link |\n| Success line | 5 bookings in two weeks |\n| If it fails | Change how we reach people or what we charge |\n\nGet your teacher's approval before contacting people or taking money.\n\n**Cheap prototypes:** a paper mockup, a clickable screen, a sample, a role-played service visit, a one-page order form.\n\n**Record:** what you did, the numbers, what surprised you, what you changed and what the test does *not* show.\n\nA missed success line is a result. Moving the line afterward is not allowed.\n\n**Check yourself**\n- [ ] The success line was set first\n- [ ] I wrote down the limits\n- [ ] The result changed or confirmed a decision",
+   "key": "guide_validation"
+  },
+  "guide_sales_funnel": {
+   "body": "A funnel counts how many people get through each step.\n\n| Step | Example (made up) |\n|---|---|\n| Reached | 40 households get a flyer |\n| Interested | 7 visit the booking page |\n| Bought | 3 book |\n| Came back | Not known yet |\n\n**Conversion** = bought ÷ reached = 3 ÷ 40 = 7.5%.\n\n**Plan backward:** 1,000 sales at 7.5% means reaching about 13,300 households. Can you do that? What does it cost?\n\n**Cost to win a customer** = money and hours spent ÷ customers gained. It must be well below what a customer is worth to you.\n\n**Test one channel at a time** so you know what worked.\n\n**Common mistakes**\n- \"We will use social media\" with no number\n- Assuming every customer comes back\n\n**Check yourself**\n- [ ] Each step has a number labeled tested or assumed\n- [ ] My sales forecast follows from the funnel",
+   "key": "guide_sales_funnel"
+  },
+  "guide_capacity": {
+   "body": "Capacity is the most you can deliver. A sales forecast above it is fiction.\n\n**Map the work** from order to payment. For each step write who does it, how long it takes and what can go wrong.\n\n**Find the bottleneck:** the step that limits everything else.\n\n**Capacity** = available time ÷ time per unit. A 7-hour day with 70 minutes per job allows 6 jobs, not 6 and a bit more if you hurry.\n\nInclude setup, travel, cleanup, redoing mistakes and days you cannot work.\n\n**Also list**\n- Suppliers, with a backup\n- One quality check before the customer gets it\n- What happens if the key person is out\n\n**Check yourself**\n- [ ] I timed the work or labeled the time as a guess\n- [ ] Forecast sales fit inside capacity in the busiest month\n- [ ] I know what would raise the bottleneck and its cost",
+   "key": "guide_capacity"
+  },
+  "guide_staffing": {
+   "body": "**Start with the work, not job titles.** List the weekly hours each area needs, then divide by the hours one person can give.\n\n**Loaded cost** is wage plus employer taxes, benefits, training and equipment. A common planning estimate is 1.2 to 1.4 times wages. Label it an assumption.\n\n**Example:** a $36,000 wage × 1.25 = $45,000 loaded.\n\n| Role | Count | Loaded cost each | Total |\n|---|---|---|---|\n| Mechanic | 7 | $45,000 | $315,000 |\n\n**Hire when** you are turning away work or a task is being done badly, and the added sales cover the cost.\n\n**Hand off** tasks that can be written as a checklist first. Keep decisions that could sink the company until someone is ready.\n\nCheck current rules on who counts as an employee and on workers under 18.\n\n**Check yourself**\n- [ ] Payroll matches the capacity plan\n- [ ] Founder pay is shown\n- [ ] Each hire has a trigger",
+   "key": "guide_staffing"
+  },
+  "guide_funding_risk": {
+   "body": "**Profit is not cash.** You can be profitable and unable to pay a bill because a customer pays later. List money in and out by month and find the lowest point.\n\n**Funding choices**\n| Source | You give up |\n|---|---|\n| Savings | Your own cushion |\n| Customers paying ahead | A promise you must keep |\n| Loan | Repayment with interest |\n| Grant or competition | Time, and rules on use |\n| Investor | Part of the company |\n\n**An ask** says how much, what each part buys, and what result it should produce by when.\n\n**Legal and ethics:** find the licenses, insurance, safety and privacy rules for your kind of business. Cite official sources. A class plan is not legal advice, and nothing gets formed, sold or spent without your teacher's approval.\n\n**Risk register**\n| Risk | How likely | How bad | What we do | Who watches |\n|---|---|---|---|---|\n\n**Check yourself**\n- [ ] I know my lowest cash month\n- [ ] My uses add up to my ask",
+   "key": "guide_funding_risk"
+  },
+  "guide_model_audit": {
+   "body": "Trade models with a teammate and try to break it.\n\n**The checks**\n1. Every input is in one place, with a source or \"assumption\"\n2. Revenue = price × quantity\n3. Change the price: everything that should move does\n4. Break-even matches the formula by hand\n5. Volume fits inside capacity\n6. Workers, vehicles and space match the volume\n7. Startup costs are counted once\n8. Base and downside cases both exist\n9. Founder and growth forecasts are separate\n10. The plan, the deck and the model show the same numbers\n\n**Find the number that matters most:** lower each big assumption by 20%, one at a time, and see which moves profit most. Test that one next.\n\n**Check yourself**\n- [ ] Someone else reproduced one result by hand\n- [ ] I can name my most sensitive assumption",
+   "key": "guide_model_audit"
+  },
+  "guide_final_pitch": {
+   "body": "**Proposal:** one argument, not parts stapled together. Start with a half-page summary: customer, problem, solution, proof, numbers, ask.\n\n**Deck order:** problem, evidence, solution, economics, growth, team, risk, next step.\n\n**Panel timing:** 12 minutes to present, 6 for questions. Aim to finish at 11:30.\n\n**Handoffs:** one sentence that leads into the next person's part. Rehearse them on their own.\n\n**Questions:** agree who takes money, operations, customers and risk. Answer briefly, give evidence, and admit what you have not tested. Do not talk over a teammate.\n\n**Expect**\n- What shows people would pay?\n- Which assumption drives profit most?\n- What changes when the founder cannot do everything?\n\n**Backup:** save a PDF of the deck.\n\n**Check yourself**\n- [ ] Every number matches the model\n- [ ] Each of us can answer on any section\n- [ ] We end with a clear ask",
+   "key": "guide_final_pitch"
+  },
+  "guide_portfolio": {
+   "body": "The portfolio shows how your judgment changed. It is not a scrapbook.\n\n**Include**\n- Your first concept\n- Resume or hiring materials\n- One revision driven by feedback\n- One financial tradeoff\n- One risk and one open question\n- A next step\n\n**For each item, write three sentences:** what it shows, what you decided, what you would do differently.\n\n**Reflect on the traits:** curiosity, agency, resourcefulness, responsible risk-taking, experimentation, adaptability, ethical responsibility and team leadership. Pick two or three you can prove with a moment from the semester.\n\n**Weak:** \"I learned teamwork.\"\n**Strong:** \"When our flyer test missed, I wanted more flyers. My partner proposed a lot day. I agreed to test it first, and it tripled our bookings.\"\n\n**Check yourself**\n- [ ] I separated my work from the team's\n- [ ] I included something that did not work",
+   "key": "guide_portfolio"
+  },
+  "tpl_venture_plan_outline": {
+   "body": "Word document for Milestone I.",
+   "key": "tpl_venture_plan_outline"
+  },
+  "tpl_financial_model": {
+   "body": "Spreadsheet with units, cash flow and a downside case.",
+   "key": "tpl_financial_model"
+  },
+  "tpl_evidence_log": {
+   "body": "What you know, how you know it, and what is still a guess.",
+   "key": "tpl_evidence_log"
+  },
+  "tpl_competitor_comparison": {
+   "body": "Direct and indirect substitutes side by side.",
+   "key": "tpl_competitor_comparison"
+  },
+  "tpl_validation_record": {
+   "body": "What you tested and what happened.",
+   "key": "tpl_validation_record"
+  },
+  "tpl_pitch_deck_guide": {
+   "body": "What each slide needs to show.",
+   "key": "tpl_pitch_deck_guide"
+  },
+  "tpl_pitch_scorecard": {
+   "body": "Feedback sheet for watching a pitch.",
+   "key": "tpl_pitch_scorecard"
+  },
+  "tpl_resume": {
+   "body": "For hiring events.",
+   "key": "tpl_resume"
+  },
+  "tpl_job_description": {
+   "body": "For founders who are hiring.",
+   "key": "tpl_job_description"
+  },
+  "tpl_interview_prompts": {
+   "body": "Questions for both sides of the table.",
+   "key": "tpl_interview_prompts"
+  },
+  "tpl_preference_ranking": {
+   "body": "Your choices stay private.",
+   "key": "tpl_preference_ranking"
+  },
+  "tpl_team_charter": {
+   "body": "Roles, decisions and how you work together.",
+   "key": "tpl_team_charter"
+  },
+  "tpl_contribution_log": {
+   "body": "Your record of what you did.",
+   "key": "tpl_contribution_log"
+  },
+  "tpl_final_proposal_checklist": {
+   "body": "Check this before you hand in the proposal.",
+   "key": "tpl_final_proposal_checklist"
+  },
+  "tpl_portfolio": {
+   "body": "Your individual portfolio.",
+   "key": "tpl_portfolio"
+  },
+  "example_founder_plan": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its interviews, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: driveway bike tune-ups\n\n## Opportunity\n**Customer:** parents in households with two or more bikes and a car that cannot easily carry them.\n**Problem:** a bike with bad brakes or a flat sits for weeks, because fixing it means two trips to a shop.\n**Value:** tune-ups in your driveway, same day, no hauling.\n**Difference:** the visit comes to you. Big repairs still go to a shop.\n\n## Market\n**Interviews (12, made up):** 9 had a bike they were not riding because of a repair. 5 had paid a shop in the past year. 3 said they would rather do it themselves.\n\n| Reachable market (estimate) | Count |\n|---|---|\n| Households within a 20-minute drive | 40,000 |\n| With a ridden bike (40%) | 16,000 |\n| Likely to pay this year (25%) | 4,000 |\n\n| Alternative | Price | Trade-off |\n|---|---|---|\n| Bike shop | $85 | Two trips, days of waiting |\n| Do it yourself | Parts | Takes skill and tools |\n| Do nothing | $0 | Bike stays broken |\n\n**To test:** whether people book at $75, not just say yes. Success line: 5 paid bookings from 40 flyers.\n\n## Business model\n$75 tune-up (brakes, gears, tires, safety check). Booked online, paid on completion. Customers come from flyers, school and neighborhood groups, and referrals. Needs: repair skill, stand, tools, parts, a ride.\n\n## Startup viability\n| Startup cost | |\n|---|---|\n| Tools and repair stand | $600 |\n| Starter parts | $200 |\n| Signs, flyers, web setup | $100 |\n| Cash cushion | $300 |\n| **Funding need (savings)** | **$1,200** |\n\nPer tune-up: $75 price − $15 variable cost ($9 parts, $2.50 payment fee, $3.50 fuel) = **$60**.\nEarly fixed costs: $100 a month (insurance $40, phone and booking $25, web $5, marketing $30).\n**Break-even: 2 tune-ups a month.** The $900 spent to open is earned back after 15.\n\n## Growth model\n\n### Founder stage: $50,000 operating profit\nYearly fixed costs: vehicle $6,000, marketing $4,000, storage $1,000, insurance $900, software $600, tool replacement $500 = **$13,000**.\n\n| | Base | Downside (30% fewer jobs) |\n|---|---|---|\n| Tune-ups | 1,050 | 735 |\n| Revenue | $78,750 | $55,125 |\n| Variable costs | $15,750 | $11,025 |\n| Fixed costs | $13,000 | $13,000 |\n| **Operating profit** | **$50,000** | **$31,100** |\n\nThe profit is the founder's pay, before income tax. 1,050 jobs is about 26% of the reachable market.\n**Workload:** 1.5 hours a job with travel. If 70% of jobs fall in the six warm months, that is about 28 jobs, or 42 hours, a week before office work. This is close to the limit.\n\n### Growth stage: $1 million revenue\nAssumes parts and add-ons raise the average sale to $100 with $30 variable cost (untested). That is 10,000 sales. A mechanic doing 7 a day for 230 days completes 1,610, so 7 mechanics. Seven a day requires grouping visits at apartment and employer lots.\n\n| | Base: 7 jobs a day | Downside: 5 jobs a day |\n|---|---|---|\n| Revenue | $1,000,000 | $1,000,000 |\n| Variable costs | $300,000 | $300,000 |\n| Mechanics ($45,000 each, with taxes and benefits) | $315,000 (7) | $405,000 (9) |\n| Manager and scheduler | $110,000 | $110,000 |\n| Founder salary | $60,000 | $60,000 |\n| Vans ($8,000 each) | $56,000 | $72,000 |\n| Marketing, insurance, software, space | $98,000 | $98,000 |\n| **Operating profit** | **$61,000 (6%)** | **−$45,000** |\n\nThis needs far more than one local area: at a 20% share, about 500,000 households at the rates above.\n\n## Risk and responsible action\n- **Biggest assumption:** grouped visits make 7 jobs a day possible. Without it, the large company loses money.\n- **Safety and law:** written checklist, liability insurance, decline frame and e-bike battery repairs. Check local licensing and rules for working on private lots.\n- **Next steps:** run the flyer test, time five real tune-ups, get one insurance quote.\n- **Sources:** all figures here are invented. Yours need a link or an \"assumption\" label.",
+   "key": "example_founder_plan"
+  },
+  "example_prelim_revision": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its interviews, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: revision record\n\n| Feedback | Decision | What changed | Why |\n|---|---|---|---|\n| \"People can already go to a bike shop.\" | Change | Added a comparison slide showing two trips and days of waiting | My difference is convenience, and I had not shown it |\n| \"Can one person really do 1,050 jobs?\" | Change | Added hours per week in the busy season | 28 jobs a week is close to my limit |\n| \"$1 million sounds easy, just hire people.\" | Change | Built mechanics, vans and managers into the model | At 5 jobs a day it loses $45,000 |\n| \"Charge $100, shops charge a lot.\" | Test first | Kept $75; will ask at two prices | I have no evidence for $100 on a basic tune-up |\n| \"Add a phone app.\" | Keep as is | Nothing | A booking form does the job and costs far less |\n\n**Most important change:** I now show that the large version only works if visits are grouped. That is my next thing to test.",
+   "key": "example_prelim_revision"
+  },
+  "example_comp1_pitch": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its interviews, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: six-minute pitch outline\n\n| Time | Slide | What I say |\n|---|---|---|\n| 0:00–0:40 | The garage bike | A flat tire should not end your riding season. |\n| 0:40–1:30 | Evidence | 9 of 12 parents I interviewed had a bike they could not ride. 5 had paid a shop. |\n| 1:30–2:15 | Solution | $75 tune-up in your driveway, same day, with a safety checklist. |\n| 2:15–2:55 | Alternatives | Shop, do it yourself, do nothing. Where we win and where we do not. |\n| 2:55–3:50 | Unit economics | $75 price, $15 cost, $60 left. Two jobs a month cover early fixed costs. |\n| 3:50–5:05 | Growth | $50,000 takes 1,050 jobs. $1 million takes 7 mechanics and clears 6%, or loses money if they manage only 5 jobs a day. |\n| 5:05–6:00 | Risk and next test | Grouped visits are unproven. I will run one lot day and count jobs completed. |\n\n## Likely questions\n**What shows people will pay, not just like it?**\n\"Five of 12 paid a shop last year. Nobody has paid me yet. My test is 5 bookings from 40 flyers.\"\n\n**What if sales are 30% lower?**\n\"Profit drops from $50,000 to $31,100. I would cut the vehicle cost and add fall tune-up offers.\"\n\n**Why not stay small?**\n\"That may be the better business. A 6% margin at $1 million leaves little room for a bad month.\"\n\n(Interview and price details are made up for this example.)",
+   "key": "example_comp1_pitch"
+  },
+  "example_hiring1": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# For candidates\n\n## Resume: Candidate A\n**Looking for:** an operations role where I can organize how work gets done.\n\n**Skills, with proof**\n- Planning: ran the schedule for a 3-person bake stall over two school fundraisers\n- Repair: maintain my family's four bikes\n- Records: kept a cost sheet that showed our first venture idea lost money on each sale\n\n**Projects:** my founder venture (meal kits): 8 interviews, break-even model, decided to stop.\n\n## Two work stories\n1. **Situation:** our stall ran out of stock by noon. **Action:** I counted sales by hour and proposed baking in two batches. **Result:** we sold through the afternoon at the next fundraiser.\n2. **Situation:** my meal-kit idea looked profitable. **Action:** I added packaging and my time. **Result:** it lost money. I now price time first.\n\n**Role-fit reflection:** I am better at making a plan work than at pitching it. I want to practice selling.\n\n# For founders\n\n## Curbside Cycle: company profile\nDriveway bike tune-ups. Passed Competition I. Biggest open question: can we do enough jobs a day?\n\n## Job: operations lead\n**You will own:** scheduling, the repair checklist, timing each job.\n**Essential:** reliable, careful with details, willing to learn basic repair.\n**First two weeks:** time five tune-ups and plan one test lot day.\n\n| Interview question | Look for |\n|---|---|\n| Tell me about something you organized. | Their own actions and a result |\n| A job runs 30 minutes over. What do you do? | Tells the customer, then finds the cause |\n| What do you want to get better at? | Honest and specific |\n\n**Notes on Candidate A:** showed cost records and a decision to stop an idea. Strong on detail. Less experience with customers.",
+   "key": "example_hiring1"
+  },
+  "example_company_dossier": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: company dossier\nTeam of two: Founder and Operations lead.\n\n## What changed since Competition I\n| We believed | What we found | What we changed |\n|---|---|---|\n| Flyers would bring bookings at $75 | 40 flyers, 3 bookings (success line 5) | Lead with group \"lot days\" at apartment complexes |\n| 7 jobs a day on lot days | 6 jobs in one 7-hour day | Rebuilt the growth model at 6 |\n\n## Customer evidence and prototype\nWe ran a written booking form and one approved lot day at a 120-unit complex: 6 paid jobs. Two customers wanted evening drop-off, so we added it to the form.\n**Limits:** one site, one Saturday, in good weather.\n\n## Sales and marketing\nFunnel from the flyer test: 40 reached, 7 visited, 3 booked (7.5%). Next channel: property managers. Assumed repeat: 1.5 jobs per household a year, so 1,050 jobs needs about 700 households.\n\n## Operations and staffing\nBook, confirm, set up, inspect, repair, safety check, pay. Bottleneck: repair time, about 70 minutes on a lot. Parts from a main supplier with a local shop as backup.\nFounder stage: one mechanic, seasonal help for booking. Growth stage: 8 mechanics, manager, scheduler and founder.\n\n## Financial model\n$75 price, $15 variable cost, $60 contribution.\n\n| Founder stage, per year | Base | Downside |\n|---|---|---|\n| Jobs | 1,050 | 735 |\n| Operating profit after $13,000 fixed costs | $50,000 | $31,100 |\n\nBreak-even: 217 jobs a year.\n\n| Growth stage ($100 average sale, untested) | 6 jobs a day | 5 jobs a day |\n|---|---|---|\n| Revenue | $1,000,000 | $1,000,000 |\n| Variable costs | $300,000 | $300,000 |\n| Mechanics at $45,000 | $360,000 (8) | $405,000 (9) |\n| Manager, scheduler, founder | $170,000 | $170,000 |\n| Vans at $8,000 | $64,000 | $72,000 |\n| Other fixed | $98,000 | $98,000 |\n| **Operating profit** | **$8,000** | **−$45,000** |\n\n## Funding, risks and sources\nStartup need $1,200 from savings (simulated). Risks: rain (book a backup date), injury or damaged bike (checklist, insurance), e-bike batteries (we decline them). Check licensing and property rules before any real operation. All figures are invented; yours need sources.\n\n## Who did what\nFounder: flyer test, model. Operations lead: lot day, timing, checklist.",
+   "key": "example_company_dossier"
+  },
+  "example_comp2_pitch": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: ten-minute pitch outline\n\n| Time | Speaker | Slide and point |\n|---|---|---|\n| 0:00–1:00 | Founder | Problem: the bike that sits in the garage |\n| 1:00–2:30 | Founder | What we tested: flyers missed our line, the lot day worked |\n| 2:30–3:30 | Operations | The service, with the safety checklist |\n| 3:30–4:45 | Operations | How a lot day runs and why repair time limits us |\n| 4:45–6:00 | Founder | Sales: property managers, funnel, repeat assumption |\n| 6:00–7:30 | Founder | $50,000 takes 1,050 jobs; downside $31,100 |\n| 7:30–8:45 | Operations | $1 million takes 8 mechanics and clears only $8,000 |\n| 8:45–10:00 | Both | Biggest risk and next test: 4 more lot days |\n\n## Likely questions\n**Why show a growth model that barely profits?**\nFounder: \"Because that is what the evidence supports. At 6.5 jobs a day we need 7 mechanics and clear $61,000.\"\n\n**One lot day is not much proof.**\nOperations: \"Agreed. It was one site in good weather. We plan four more.\"",
+   "key": "example_comp2_pitch"
+  },
+  "example_contrib2": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Operations lead, Curbside Cycle\n\n## Work I owned\n| Date | What I did | Proof |\n|---|---|---|\n| Feb 26 | Wrote the repair and safety checklist | Checklist file |\n| Mar 2 | Timed five practice tune-ups | Timing sheet |\n| Mar 8 | Planned and ran the lot day | Sign-up list, notes |\n| Mar 15 | Rebuilt capacity numbers | Model, operations tab |\n\n## Follow-through\nI committed to the lot day by Mar 8 and ran it then. My supplier list was four days late; I told my partner and finished it on Mar 12.\n\n## A decision and why\nWe planned on 7 jobs a day. We did 6. I argued for using 6 even though it made the $1 million case look much weaker, because it was the only number we had observed.",
+   "key": "example_contrib2"
+  },
+  "example_hiring2": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# For finalist companies\n\n## Curbside Cycle: staffing plan\n| Role | Owns | Proof we want |\n|---|---|---|\n| Founder (filled) | Direction, model, pitch | |\n| Operations lead (filled) | Lot days, quality | |\n| Sales lead (open) | Property managers, funnel | Persuaded someone, or ran outreach with numbers |\n| Finance lead (open) | Cash, audit, funding ask | A model they can explain and defend |\n\n# For candidates\n\n## Updated resume: Candidate B\n**Looking for:** sales lead.\n- Ran a 30-person outreach test for my Phase II company and tracked each response\n- Changed our message after 0 replies to the first version; the second got 6\n- Presented the sales section at Competition II\n\n**Story:** our first message described features. I rewrote it around the customer's problem, tested it on a second group and recorded both results.\n\n**Growth and role fit:** in Phase I I avoided asking people for anything. I now like testing messages. I still need practice hearing \"no\" in person.",
+   "key": "example_hiring2"
+  },
+  "example_final_proposal": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: final proposal\n\n## Summary\nFamilies leave bikes unridden because getting them to a shop is a hassle. We tune them up where people live, mainly on group lot days. Four test days averaged 6.5 jobs. We ask for $3,500 to run one full season.\n\n## Opportunity, market and competition\nParents with two or more bikes. About 4,000 households nearby might pay in a year (estimate). Alternatives: shop ($85, two trips), do it yourself, do nothing.\n\n## Product, validation and iteration\nTune-up with safety check, plus parts as needed. Flyers alone missed our target, so we moved to lot days. Four lot days: 26 jobs. 40 paid jobs in all: average sale $101.\n**Limits:** one season, a few sites, a small sample.\n\n## Sales and growth\nProperty managers and employers host lot days; residents book online. Referrals and fall reminders for repeat visits.\n\n## Operations and implementation\n| When | Step | Owner |\n|---|---|---|\n| Month 1 | Insurance quote, 2 host sites | Sales |\n| Months 2–3 | Weekly lot days, time every job | Operations |\n| Month 4 | Review cash and add-on sales | Finance |\n| Month 6 | Decide on a second mechanic | Founder |\n\n## Financial model\nAverage sale $101, variable cost $30, contribution **$71**. Fixed costs $13,000.\n\n| Founder stage | Base | Downside |\n|---|---|---|\n| Jobs | 888 | 621 |\n| Revenue | $89,688 | $62,721 |\n| Variable costs | $26,640 | $18,630 |\n| **Operating profit** | **$50,048** | **$31,091** |\n\nBreak-even: 184 jobs a year.\n\n| Growth stage: $1 million at a $100 average | Mechanics | Operating profit |\n|---|---|---|\n| 6.5 jobs a day | 7 | $61,000 |\n| 6 jobs a day | 8 | $8,000 |\n| 5 jobs a day | 9 | −$45,000 |\n\n## Funding and use\n| Use | Amount |\n|---|---|\n| Second stand and tool set | $600 |\n| Cargo trailer | $1,400 |\n| Parts stock | $800 |\n| Insurance upgrade | $400 |\n| Cash cushion | $300 |\n| **Total** | **$3,500** |\n\n## Risks, ethics and unknowns\nWeather, injury or damage claims, property rules, winter demand. We decline e-bike battery and frame repairs and never push parts a bike does not need. Unknown: repeat rate and demand beyond nearby towns.\n\n## Team contributions and sources\nFounder: model, pitch. Operations: lot days. Sales: host sites. Finance: audit. All figures are invented; yours need sources.",
+   "key": "example_final_proposal"
+  },
+  "example_final_pitch": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Curbside Cycle: twelve-minute pitch outline\n\n| Time | Speaker | Point |\n|---|---|---|\n| 0:00–1:15 | Founder | Problem and who has it |\n| 1:15–3:15 | Sales | Evidence, including the flyer test that missed |\n| 3:15–4:30 | Operations | The service and a lot day |\n| 4:30–6:30 | Finance | Unit economics and $50,000 founder stage |\n| 6:30–8:00 | Finance | $1 million: profit depends on jobs per day |\n| 8:00–9:00 | Operations | Staffing and quality as we grow |\n| 9:00–10:15 | Sales | Risks and what we do about them |\n| 10:15–11:30 | Founder | Ask: $3,500, and what it should prove |\n\n## Who takes which questions\nCustomers: Sales. Numbers: Finance. Delivery and safety: Operations. Strategy: Founder.\n\n## Sample answers\n**Which assumption drives profit most?** \"Jobs per day. From 6.5 to 5, the large company goes from $61,000 profit to a $45,000 loss.\"\n**What if the panel thinks this should stay small?** \"That is reasonable. The founder-stage business is the stronger case today.\"",
+   "key": "example_final_pitch"
+  },
+  "example_contrib3": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Sales lead, Curbside Cycle\n\n## Work and ownership\n| What I did | Proof |\n|---|---|\n| Contacted 6 property managers, with approval | Outreach log |\n| Booked 3 host sites | Confirmation notes |\n| Wrote the sales section and two slides | Proposal and deck |\n\n## Collaboration and follow-through\nI gave Operations booking lists two days before each lot day, except once, when the list was a day late. We added a standing deadline.\n\n## Decisions and feedback\nA judge-style question in our mock panel asked why a manager would say yes. I had only talked about residents. I added what the property gets (a resident perk at no cost) and asked two managers whether that mattered. One said yes, one said insurance mattered more, so we added proof of insurance to the pitch.",
+   "key": "example_contrib3"
+  },
+  "example_portfolio": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n# Portfolio: Curbside Cycle founder\n\n## Founder stage\n**First concept:** driveway tune-ups at $75.\n**Learned:** 9 of 12 parents had a bike they could not ride. My first $1 million model was only a multiplication. Adding workers and vans showed how thin it was.\n\n## Professional growth\nI moved from doing everything to owning the model and pitch. **Feedback revision:** asked whether one person could do 1,050 jobs, I added weekly hours and found the busy season was near my limit.\n\n## How the venture changed\n| Change | Tradeoff |\n|---|---|\n| Flyers to lot days | More jobs per trip, but we depend on property managers |\n| Added parts sales | Higher average sale, with more stock to pay for |\n\n**Risk:** jobs per day. **Open question:** do households come back?\n\n## Reflection and next step\n**Experimentation:** we set success lines before testing, so a miss changed our plan instead of our story.\n**Adaptability:** I wanted the big company. The evidence favored the small one.\n**Next:** before a future venture grows, I will time the work first. For this one, I would offer a fall reminder to past customers and count who books within a month.",
+   "key": "example_portfolio"
+  },
+  "example_class_01": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Three ideas compared\n| Idea | Problem I have seen | Can I test it now? |\n|---|---|---|\n| Driveway bike tune-ups | Bikes sit broken | Yes, I can repair |\n| Meal kits | Busy weeknights | Hard, food rules |\n| Phone app for chores | Arguments at home | No, I cannot build it |\n\n## Concept\nI will tune up bikes in family driveways so nobody has to haul them to a shop.\n\n**Why this one:** I have the repair skill, the first test is cheap, and I know families to ask.",
+   "key": "example_class_01"
+  },
+  "example_class_02": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Problem (not a solution):** a bike with bad brakes or a flat sits for weeks because fixing it takes two trips to a shop.\n\n**Target customer:** parents in households with two or more bikes and a car that cannot easily carry them.\n\n**Value proposition:** tune-ups in your driveway, same day, no hauling.\n\n## Assumptions to test\n1. Parents find hauling bikes a real hassle.\n2. They will pay $75.\n3. They will let a student-run service work at home, with an adult present.",
+   "key": "example_class_02"
+  },
+  "example_class_03": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Reachable market (estimate)\n| Group | Households |\n|---|---|\n| Within a 20-minute drive (assumption) | 40,000 |\n| With a ridden bike (40%, assumption) | 16,000 |\n| Likely to pay this year (25%, assumption) | 4,000 |\n\n## Research plan\n- Interview 12 parents I already know, with permission.\n- Ask about the last broken bike, what they did and what it cost.\n- Note trends: more family cycling is a claim I still need a source for.\n- Say what the notes are for, take no names, and let anyone stop.",
+   "key": "example_class_03"
+  },
+  "example_class_04": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Competitor matrix\n| Alternative | Price | Hauling | Wait |\n|---|---|---|---|\n| Bike shop | $85 | Yes | Days |\n| Do it yourself | Parts | No | Needs skill |\n| Do nothing | $0 | No | Stays broken |\n| Curbside Cycle | $75 | No | Same day |\n\n## Business model\nOne-time fee per tune-up, paid on completion. Channels: flyers, neighborhood groups, referrals.\n\n## Customer journey\nSees flyer, books online, adult confirms, we arrive, repair, safety check, pays.",
+   "key": "example_class_04"
+  },
+  "example_class_05": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Startup money\nTools and stand $600, starter parts $200, signs and web $100, cushion $300. **Total $1,200.**\n\n## Unit economics\nPrice $75, variable cost $15 ($9 parts, $2.50 fee, $3.50 fuel), **contribution $60**.\n\n## Break-even\nFixed costs $100 a month. $100 ÷ $60 = 1.7, so **2 tune-ups a month**. The $900 spent to open is earned back after 15.",
+   "key": "example_class_05"
+  },
+  "example_class_06": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Working back from $50,000 profit\nYearly fixed costs $13,000. Needed contribution $63,000 ÷ $60 = **1,050 tune-ups**.\n\n| | Base | 30% fewer jobs |\n|---|---|---|\n| Jobs | 1,050 | 735 |\n| Revenue | $78,750 | $55,125 |\n| Profit | $50,000 | $31,100 |\n\n**Workload:** about 42 hours a week in the busy season, close to my limit. **Cash:** $1,200 to start. **Pay:** the profit is my pay, before tax.",
+   "key": "example_class_06"
+  },
+  "example_class_07": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## $1 million = price × volume\nAverage sale $100 (assumes add-ons, untested) × 10,000 jobs.\n\n| | 7 jobs a day | 5 jobs a day |\n|---|---|---|\n| Mechanics | 7 | 9 |\n| Operating profit | $61,000 | −$45,000 |\n\nAlso needed: manager, scheduler, vans, marketing $98,000 with insurance, software and space.\n\n**What this tells me:** the large version only works if visits are grouped.",
+   "key": "example_class_07"
+  },
+  "example_class_08": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Draft pitch outline\nProblem, solution, market, competitors, unit economics, growth, ask.\n\n## Feedback received\n- \"People can already go to a bike shop.\"\n- \"Can one person really do 1,050 jobs?\"\n\n## Feedback I gave\nTo a classmate: \"Your price is $10 but you showed no cost per item. Add it, so we can see if each sale makes money.\"",
+   "key": "example_class_08"
+  },
+  "example_class_09": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Feedback compared\n| Comment | Heard from | Priority |\n|---|---|---|\n| Why not a shop? | 4 people | 1 |\n| Too much work for one person | 2 people | 2 |\n| Add a phone app | 1 person | Not now |\n\n## Revision priorities\n1. Add a slide comparing two shop trips with one visit.\n2. Show busy-season hours.\n\nNo app: a booking form does the job.",
+   "key": "example_class_09"
+  },
+  "example_class_10": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Revised claim\nBefore: \"$1 million is just more workers.\"\nAfter: \"At $1 million the profit is thin (6%), and it becomes a loss if mechanics do 5 jobs a day.\"\n\n## Model change\nAdded mechanics, vans and managers as separate lines.\n\n## Still weak\nThe $100 average sale has no evidence. I will ask at two prices.",
+   "key": "example_class_10"
+  },
+  "example_class_14": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Job description\n**Role:** operations lead. **Owns:** scheduling, repair checklist, timing jobs.\n**Essential:** careful, reliable, willing to learn repair.\n\n## Interview questions\n1. Tell me about something you organized.\n2. A job runs 30 minutes over. What do you do?\n\n## My preparation\nStory: my flyer draft was unclear, I tested it on two parents and rewrote it.",
+   "key": "example_class_14"
+  },
+  "example_class_16": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Team charter\n**Members:** Founder and Operations lead.\n**Founder owns:** flyer test, model, pitch. **Operations owns:** lot day, timing, checklist.\n**Meet:** start of each class. **Missed deadline:** tell the other a day early.\n\n## Revision priorities\n1. Do people book at $75?\n2. How many jobs fit in a day?\nWe disagreed on which is riskier and chose to test bookings first, because it is cheaper.",
+   "key": "example_class_16"
+  },
+  "example_class_17": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Riskiest assumption:** parents will book and pay $75.\n\n**Method:** 40 flyers, handed out with approval, with a booking form.\n\n**Success:** 5 paid bookings or more in one week.\n**If we miss:** change how we reach people before changing the price.\n\n**Data collected:** flyers given, forms opened, bookings. No names kept beyond what a booking needs.",
+   "key": "example_class_17"
+  },
+  "example_class_18": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Test piece\nA one-page booking form and a walkthrough of one visit.\n\n## Result\n40 flyers, 7 form visits, **3 bookings**. We missed the line of 5.\n\n## What changed\nWe will try group \"lot days\" at apartment complexes, so people see the work happening. The price stays at $75 for now.",
+   "key": "example_class_18"
+  },
+  "example_class_19": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Who we can reach:** residents of complexes whose managers agree.\n**Channel to test:** property managers, with teacher approval.\n\n| Step (flyer test) | People |\n|---|---|\n| Reached | 40 |\n| Visited form | 7 |\n| Booked | 3 (7.5%) |\n\n**Repeat (assumption):** 1.5 jobs per household a year, so 1,050 jobs needs about 700 households.\n**Target:** 2 host sites.",
+   "key": "example_class_19"
+  },
+  "example_class_20": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Delivery map\nBook, confirm, set up, inspect, repair, safety check, pay.\n\n**Suppliers:** one main parts supplier, a local shop as backup.\n**Bottleneck:** repair time, about 70 minutes a job.\n**Capacity:** one mechanic did 6 jobs in a 7-hour lot day.\n**Check:** our forecast assumed 7 a day. That is too high, so we will use 6.",
+   "key": "example_class_20"
+  },
+  "example_class_21": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Role | Does | Yearly cost |\n|---|---|---|\n| Founder | Direction, sales | $60,000 |\n| 8 mechanics | Repairs | $360,000 |\n| Manager and scheduler | Daily running | $110,000 |\n\nCost per mechanic is $45,000 with taxes and benefits (assumption).\n\n**Hire first:** seasonal booking help, when bookings pass what the founder can answer. **Handoff:** scheduling.",
+   "key": "example_class_21"
+  },
+  "example_class_22": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Cash need:** $1,200 to start, from savings (simulated).\n**Structure:** to research; a sole proprietorship is simple but does not separate personal risk.\n**Liability:** insurance, written checklist, decline e-bike batteries and frame damage.\n**Ethics:** never replace a part a bike does not need.\n**Rules to check:** local licensing and permission to work on private lots. Not yet confirmed.",
+   "key": "example_class_22"
+  },
+  "example_class_23": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| $1M case | Before | Now |\n|---|---|---|\n| Jobs a day | 7 | 6 |\n| Mechanics | 7 | 8 |\n| Operating profit | $61,000 | $8,000 |\n\n$50,000 case: 1,050 jobs; downside $31,100.\n\n**Check:** 8 mechanics × 6 jobs × 230 days = 11,040, enough for 10,000 jobs.",
+   "key": "example_class_23"
+  },
+  "example_class_27": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Staffing plan\n| Role | Status | Proof we want |\n|---|---|---|\n| Founder | Filled | |\n| Operations | Filled | |\n| Sales lead | Open | Has run outreach with numbers |\n| Finance lead | Open | Can explain a model |\n\n## Job posting\n**Sales lead:** win two host sites and track every contact.",
+   "key": "example_class_27"
+  },
+  "example_class_28": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Person | Role | Commitment |\n|---|---|---|\n| Founder | Direction, pitch | Weekly plan |\n| Operations | Lot days | Time every job |\n| Sales | Host sites | 2 sites by April |\n| Finance | Model | Audit by April 21 |",
+   "key": "example_class_28"
+  },
+  "example_class_29": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Goal:** prove lot days work at more than one site.\n\n| Milestone | Date | Owner |\n|---|---|---|\n| Second host site | April 15 | Sales |\n| Four timed lot days | April 15 | Operations |\n| Audit | April 21 | Finance |\n\n**Judge feedback:** \"One Saturday is not proof.\" We will run more days.\n**Charter:** same meeting time; new members get the files on day one.",
+   "key": "example_class_29"
+  },
+  "example_class_30": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Product:** tune-up with safety check, mainly on group lot days.\n**Customer:** residents; property managers host.\n**Edge:** several bikes at one stop, no hauling.\n**Fixed mismatch:** the plan still said \"flyers first\" while the model assumed lot days. Both now say lot days.",
+   "key": "example_class_30"
+  },
+  "example_class_31": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Test | Result |\n|---|---|\n| Four lot days | 26 jobs, average 6.5 a day |\n| All paid jobs | 40 |\n| Average sale with parts | $101 |\n\n**Changed:** added a parts list the customer approves before we fit anything.\n**Limits:** few sites, one season, small sample.",
+   "key": "example_class_31"
+  },
+  "example_class_32": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| When | Step | Owner | Depends on |\n|---|---|---|---|\n| Month 1 | Insurance quote | Finance | |\n| Month 1 | 2 host sites | Sales | Insurance |\n| Months 2-3 | Weekly lot days | Operations | Sites |\n| Month 4 | Review cash | Finance | Records |\n| Month 6 | Decide on second mechanic | Founder | Demand |",
+   "key": "example_class_32"
+  },
+  "example_class_33": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Check | Result |\n|---|---|\n| Contribution | $101 - $30 = $71 |\n| Break-even | $13,000 ÷ $71 = 184 jobs |\n| Base, 888 jobs | Profit $50,048 |\n| Bad year, 621 jobs | Profit $31,091 |\n| Capacity | 888 jobs fit one mechanic |\n\n**Fixed:** one sheet still used $75 as the average. **Cash need:** $3,500 for a full season.",
+   "key": "example_class_33"
+  },
+  "example_class_34": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Options:** savings, family loan, preorders, school grant. We prefer a grant or savings: no debt.\n\n| Use | Amount |\n|---|---|\n| Second tool set | $600 |\n| Cargo trailer | $1,400 |\n| Parts | $800 |\n| Insurance | $400 |\n| Cushion | $300 |\n| **Ask** | **$3,500** |\n\n**Milestone:** one season averaging 6.5 jobs a lot day.",
+   "key": "example_class_34"
+  },
+  "example_class_35": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Risk | Likely | Plan |\n|---|---|---|\n| Rain | High | Book a backup date |\n| Damaged bike | Medium | Check-in photos, insurance |\n| Manager says no | Medium | Keep 3 sites in talks |\n| Winter demand | High | Fall reminders, lower costs |\n| E-bike battery fire | Low, severe | Decline batteries |",
+   "key": "example_class_35"
+  },
+  "example_class_36": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Draft contents\nSummary, market, product and tests, sales, operations, finances, funding, risks, team.\n\n## Cross-check\n| Claim | Matches model? |\n|---|---|\n| 888 jobs for $50,000 | Yes |\n| 6.5 jobs a day | Yes, from 4 lot days |\n| 4,000 likely households | Estimate, labeled |\n\n**Still needed:** a source for the household count.",
+   "key": "example_class_36"
+  },
+  "example_class_37": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n1. Bikes sit broken\n2. Four lot days, 26 jobs\n3. We come to you\n4. $101 sale, $30 cost, $71 left\n5. $50,000 takes 888 jobs; $1 million depends on jobs a day\n6. Team\n7. Risks\n8. Ask: $3,500 to run one season",
+   "key": "example_class_37"
+  },
+  "example_class_38": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n| Panel comment | Change |\n|---|---|\n| \"Why would a manager say yes?\" | Add the benefit to the property |\n| Ran 40 seconds long | Cut the app slide |\n| \"Show the bad case\" | Add 5 jobs a day line |\n\n**Keep:** the photo-free walkthrough of a lot day.",
+   "key": "example_class_38"
+  },
+  "example_class_41": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n**Panel said:** demand beyond nearby towns is unproven.\n**Across rounds:** jobs a day went from 7 (assumed) to 6 (one day) to 6.5 (four days).\n**Next test:** one lot day in a neighboring town, success line 5 paid jobs.",
+   "key": "example_class_41"
+  },
+  "example_class_42": {
+   "body": "> **This is an example.** Curbside Cycle is made up, and so are its people, tests, prices and numbers. Use the structure and reasoning, not the content.\n\n## Portfolio draft\n1. First concept and revision record\n2. Flyer test and lot day evidence\n3. Contribution records\n4. Final model\n\n## Reflection draft\nI used to treat my first number as the answer. When we measured 6 jobs and not 7, I argued for using the real number, even though our case looked weaker.",
+   "key": "example_class_42"
+  }
+ }
+}
