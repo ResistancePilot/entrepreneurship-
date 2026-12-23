@@ -7,3 +7,4 @@ The course text lives in the app's database, not in code.
 - `original.json`: the original text, for side-by-side reading.
 
 Point values, rubric criterion names, score ranges, due dates and formats were not changed.
+- `restore-removed-templates.sql`: puts back the 15 template entries removed at the teacher's request.
